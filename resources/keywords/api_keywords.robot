@@ -246,7 +246,7 @@ Get All Balances Before Transfers
 Ensure Two Accounts Exist
 
     ${response}=    GET On Session
-    ...    parabank
+    ...    bank
     ...    /customers/${Customer_Id}/accounts
     ...    expected_status=any
 
