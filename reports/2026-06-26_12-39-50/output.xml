@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-20T12:39:51.900887" rpa="false" schemaversion="5">
+<suite id="s1" name="Data Driven Csv" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\data_driven_csv.robot">
+<test id="s1-t1" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:39:53.048706" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:39:53.047937" elapsed="8.623860"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:40:01.672506" elapsed="0.063480"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:40:01.736394" elapsed="0.002608"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:39:53.045198" elapsed="8.694063"/>
+</kw>
+<kw name="Register User">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:40:01.744072" level="INFO">Typing text 'Luffy' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<msg time="2026-06-20T12:40:01.993904" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-20T12:40:01.994332" level="FAIL">Element with locator 'xpath=//input[@id='customer.firstName']' not found.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-06-20T12:40:01.742894" elapsed="0.745969">Element with locator 'xpath=//input[@id='customer.firstName']' not found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.489320" elapsed="0.000104"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.489682" elapsed="0.000072"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.490022" elapsed="0.000080"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.490323" elapsed="0.000063"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.490600" elapsed="0.000061"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.490890" elapsed="0.000063"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.491167" elapsed="0.000062"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.491441" elapsed="0.000061"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.491716" elapsed="0.000060"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.492013" elapsed="0.000068"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:02.492314" elapsed="0.000064"/>
+</kw>
+<arg>Firstname=Luffy</arg>
+<arg>Lastname=Monkey D.</arg>
+<arg>Address=Goa Kingdome</arg>
+<arg>City=Windmill Village</arg>
+<arg>State=Dawn Island</arg>
+<arg>Zipcode=10797</arg>
+<arg>Phno=9946543210</arg>
+<arg>SSN=123456</arg>
+<arg>Username=SunGod</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="FAIL" start="2026-06-20T12:40:01.741135" elapsed="0.751551">Element with locator 'xpath=//input[@id='customer.firstName']' not found.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:40:02.493975" elapsed="3.614562"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:39:53.039571" elapsed="13.069966">Element with locator 'xpath=//input[@id='customer.firstName']' not found.</status>
+</test>
+<test id="s1-t2" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:40:06.117339" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:40:06.116817" elapsed="8.832001"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:40:14.949360" elapsed="0.049862"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:40:14.999634" elapsed="0.002848"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:40:06.116022" elapsed="8.886712"/>
+</kw>
+<kw name="Register User">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:40:15.005549" level="INFO">Typing text 'Zoro' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<msg time="2026-06-20T12:40:15.263471" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-20T12:40:15.263831" level="FAIL">Element with locator 'xpath=//input[@id='customer.firstName']' not found.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-06-20T12:40:15.004973" elapsed="0.261860">Element with locator 'xpath=//input[@id='customer.firstName']' not found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.267456" elapsed="0.000153"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.268402" elapsed="0.000107"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.268768" elapsed="0.000066"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.269096" elapsed="0.000064"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.269379" elapsed="0.000060"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.269656" elapsed="0.000063"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.269935" elapsed="0.000060"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.270208" elapsed="0.000060"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.270478" elapsed="0.000058"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.270740" elapsed="0.000060"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:15.271016" elapsed="0.000088"/>
+</kw>
+<arg>Firstname=Zoro</arg>
+<arg>Lastname=Rornowa</arg>
+<arg>Address=Goa Kingdome</arg>
+<arg>City=Shells Town Marine Base</arg>
+<arg>State=Dawn Island</arg>
+<arg>Zipcode=60601</arg>
+<arg>Phno=8786543211</arg>
+<arg>SSN=567890</arg>
+<arg>Username=Swordsman</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="FAIL" start="2026-06-20T12:40:15.003917" elapsed="0.267455">Element with locator 'xpath=//input[@id='customer.firstName']' not found.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:40:15.272832" elapsed="3.204005"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:40:06.110903" elapsed="12.366645">Element with locator 'xpath=//input[@id='customer.firstName']' not found.</status>
+</test>
+<test id="s1-t3" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:40:18.488262" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<msg time="2026-06-20T12:40:26.305725" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02/screenshot</msg>
+<msg time="2026-06-20T12:40:30.344623" level="WARN">Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02/screenshot</msg>
+<msg time="2026-06-20T12:40:34.375124" level="WARN">Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02/screenshot</msg>
+<msg time="2026-06-20T12:40:38.416573" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: HTTPConnectionPool(host='localhost', port=61709): Max retries exceeded with url: /session/11064909040c210b503581d3cf89dc02/screenshot (Caused by NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-06-20T12:40:18.487758" elapsed="19.930262">Execution terminated by signal</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:38.418534" elapsed="0.000110"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="NOT RUN" start="2026-06-20T12:40:38.418886" elapsed="0.000067"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:40:18.487056" elapsed="19.932289">Execution terminated by signal</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<msg time="2026-06-20T12:40:42.470392" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02</msg>
+<msg time="2026-06-20T12:40:46.541606" level="WARN">Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02</msg>
+<msg time="2026-06-20T12:40:50.613981" level="WARN">Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02</msg>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:40:38.420537" elapsed="20.301001"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:40:18.482625" elapsed="40.240120">Setup failed:
+Execution terminated by signal</status>
+</test>
+<test id="s1-t4" name="Test Case For Data Driven" line="28">
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-06-20T12:40:58.725096" elapsed="0.005123">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-t5" name="Test Case For Data Driven" line="28">
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-06-20T12:40:58.732996" elapsed="0.005794">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-t6" name="Test Case For Data Driven" line="28">
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-06-20T12:40:58.746842" elapsed="0.009094">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-t7" name="Test Case For Data Driven" line="28">
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-06-20T12:40:58.761217" elapsed="0.003835">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-t8" name="Test Case For Data Driven" line="28">
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-06-20T12:40:58.766719" elapsed="0.005529">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-t9" name="Test Case For Data Driven" line="28">
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-06-20T12:40:58.774022" elapsed="0.004275">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-t10" name="Test Case For Data Driven" line="28">
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<tag>robot:exit</tag>
+<status status="FAIL" start="2026-06-20T12:40:58.780279" elapsed="0.004835">Test execution stopped due to a fatal error.</status>
+</test>
+<status status="FAIL" start="2026-06-20T12:39:51.906478" elapsed="66.881153"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="10" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat info="combined" combined="NOT robot:exit" pass="0" fail="3" skip="0">NOT robot:exit</stat>
+<stat pass="0" fail="10" skip="0">datadriver</stat>
+</tag>
+<suite>
+<stat name="Data Driven Csv" id="s1" pass="0" fail="10" skip="0">Data Driven Csv</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-20T12:40:06.111203" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:40:18.482766" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:40:26.305725" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02/screenshot</msg>
+<msg time="2026-06-20T12:40:30.344623" level="WARN">Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02/screenshot</msg>
+<msg time="2026-06-20T12:40:34.375124" level="WARN">Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02/screenshot</msg>
+<msg time="2026-06-20T12:40:38.416573" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: HTTPConnectionPool(host='localhost', port=61709): Max retries exceeded with url: /session/11064909040c210b503581d3cf89dc02/screenshot (Caused by NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))</msg>
+<msg time="2026-06-20T12:40:42.470392" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02</msg>
+<msg time="2026-06-20T12:40:46.541606" level="WARN">Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02</msg>
+<msg time="2026-06-20T12:40:50.613981" level="WARN">Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=61709): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/11064909040c210b503581d3cf89dc02</msg>
+<msg time="2026-06-20T12:40:58.725240" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:40:58.733137" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:40:58.746982" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:40:58.761356" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:40:58.766852" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:40:58.774150" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:40:58.780412" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+</errors>
+</robot>

@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-19T22:27:53.375453" rpa="false" schemaversion="5">
+<suite id="s1" name="TC-E2E-01" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\tests\E2E\TC-E2E-01.robot">
+<kw name="Get Customer Id" owner="api_keywords" type="SETUP">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-06-19T22:27:54.138663" level="INFO">Creating Session using : alias=bank, url=https://parabank.parasoft.com/parabank/services/bank, headers={'Accept': 'application/json'},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>bank</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<arg>headers={'Accept':'application/json'}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-06-19T22:27:54.138004" elapsed="0.001211"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-06-19T22:27:56.352663" level="INFO">GET Request : url=https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale 
+ path_url=/parabank/services/bank/login/Onepiece/laughtale 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': 'application/json', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-06-19T22:27:56.352823" level="INFO">GET Response : url=https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale 
+ status=200, reason=OK 
+ headers={'Date': 'Fri, 19 Jun 2026 16:57:54 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'X-Content-Type-Options': 'nosniff', 'Content-Encoding': 'gzip', 'CF-RAY': 'a0e413487bb4a6c8-DEL'} 
+ body={"id":12656,"firstName":"Zoro","lastName":"Roronowa","address":{"street":"Grandline","city":"Underworld","state":"Elbaf","zipCode":"311001"},"phoneNumber":"8853678533","ssn":"123456"} 
+ </msg>
+<msg time="2026-06-19T22:27:56.352969" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>bank</arg>
+<arg>/login/${username}/${password}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-06-19T22:27:54.139429" elapsed="2.213567"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-06-19T22:27:56.353830" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-06-19T22:27:56.353173" elapsed="0.000715"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:56.354558" level="INFO">${body} = {'id': 12656, 'firstName': 'Zoro', 'lastName': 'Roronowa', 'address': {'street': 'Grandline', 'city': 'Underworld', 'state': 'Elbaf', 'zipCode': '311001'}, 'phoneNumber': '8853678533', 'ssn': '123456'...</msg>
+<var>${body}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:27:56.353995" elapsed="0.000596"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${body}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-06-19T22:27:56.354710" elapsed="0.000402"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:56.355981" level="INFO">${customerID} = 12656</msg>
+<var>${customerID}</var>
+<arg>${body}[id]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:27:56.355385" elapsed="0.000653"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:56.356580" level="INFO">${Customer_Id} = 12656</msg>
+<arg>${Customer_Id}</arg>
+<arg>${customerID}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:27:56.356293" elapsed="0.000327"/>
+</kw>
+<status status="PASS" start="2026-06-19T22:27:54.137274" elapsed="2.219419"/>
+</kw>
+<test id="s1-t1" name="TC-E2E-05 Many Transfers In A Row API Balances Stay Correct" line="10">
+<kw name="Get All Balances Before Transfers" owner="api_keywords">
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-06-19T22:27:57.235416" level="INFO">GET Request : url=https://parabank.parasoft.com/parabank/services/bank/customers/12656/accounts 
+ path_url=/parabank/services/bank/customers/12656/accounts 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': 'application/json', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-06-19T22:27:57.235610" level="INFO">GET Response : url=https://parabank.parasoft.com/parabank/services/bank/customers/12656/accounts 
+ status=200, reason=OK 
+ headers={'Date': 'Fri, 19 Jun 2026 16:57:55 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'X-Content-Type-Options': 'nosniff', 'Content-Encoding': 'gzip', 'CF-RAY': 'a0e41353ddfca6c8-DEL'} 
+ body=[{"id":14121,"customerId":12656,"type":"CHECKING","balance":-284.50},{"id":16008,"customerId":12656,"type":"CHECKING","balance":700.00},{"id":16230,"customerId":12656,"type":"SAVINGS","balance":100.00}] 
+ </msg>
+<msg time="2026-06-19T22:27:57.235934" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>bank</arg>
+<arg>/customers/${Customer_Id}/accounts</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-06-19T22:27:56.357892" elapsed="0.878116"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:57.236881" level="INFO">${body} = [{'id': 14121, 'customerId': 12656, 'type': 'CHECKING', 'balance': -284.5}, {'id': 16008, 'customerId': 12656, 'type': 'CHECKING', 'balance': 700.0}, {'id': 16230, 'customerId': 12656, 'type': 'SAVING...</msg>
+<var>${body}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:27:57.236217" elapsed="0.000690"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:57.237244" level="INFO">${accA_before} = -284.5</msg>
+<var>${accA_before}</var>
+<arg>${body}[0][balance]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:27:57.237009" elapsed="0.000259"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:57.237562" level="INFO">${accB_before} = 700.0</msg>
+<var>${accB_before}</var>
+<arg>${body}[1][balance]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:27:57.237360" elapsed="0.000225"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:57.237866" level="INFO">${accC_before} = 100.0</msg>
+<var>${accC_before}</var>
+<arg>${body}[2][balance]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:27:57.237672" elapsed="0.000216"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:57.238227" level="INFO">${accA_before} = -284.5</msg>
+<arg>${accA_before}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:27:57.237989" elapsed="0.000274"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:57.238556" level="INFO">${accB_before} = 700.0</msg>
+<arg>${accB_before}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:27:57.238352" elapsed="0.000238"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:27:57.239168" level="INFO">${accC_before} = 100.0</msg>
+<arg>${accC_before}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:27:57.238914" elapsed="0.000291"/>
+</kw>
+<status status="PASS" start="2026-06-19T22:27:56.357323" elapsed="0.881947"/>
+</kw>
+<kw name="Login With Valid User" owner="common_keywords">
+<kw name="Open Browser To ParaBank" owner="common_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:27:57.240431" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-19T22:27:57.240238" elapsed="8.591166"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-19T22:28:05.831811" elapsed="0.040055"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-19T22:28:05.872051" elapsed="0.001171"/>
+</kw>
+<status status="PASS" start="2026-06-19T22:27:57.240009" elapsed="8.633389"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:28:05.874096" level="INFO">Typing text 'Onepiece' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:28:05.873630" elapsed="0.114823"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:28:05.989374" level="INFO">Typing text 'laughtale' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:28:05.988985" elapsed="0.111510"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:28:06.100885" level="INFO">Clicking button 'xpath=//input[@value='Log In']'.</msg>
+<arg>xpath=//input[@value='Log In']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:28:06.100693" elapsed="2.945257"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Accounts Overview</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:28:09.046302" elapsed="0.014522"/>
+</kw>
+<status status="PASS" start="2026-06-19T22:27:57.239774" elapsed="11.821220"/>
+</kw>
+<kw name="Transfer Funds" owner="api_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:28:09.062152" level="INFO">Clicking element 'xpath=//a[text()='Transfer Funds']'.</msg>
+<arg>${transfer_funds_link}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:28:09.061970" elapsed="0.956755"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:28:10.019401" level="INFO">Typing text '100' into text field 'xpath=//input[@id='amount']'.</msg>
+<arg>${amount_field}</arg>
+<arg>${amount}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:28:10.018982" elapsed="0.083800"/>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:28:10.103272" level="INFO">Selecting options from selection list 'xpath=//select[@id='fromAccountId']' by index 0.</msg>
+<msg time="2026-06-19T22:28:10.281360" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-19T22:28:10.281558" level="FAIL">NoSuchElementException: Message: Could not locate element with index 0; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</msg>
+<arg>${from_account}</arg>
+<arg>${from_index}</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="FAIL" start="2026-06-19T22:28:10.102988" elapsed="0.182840">NoSuchElementException: Message: Could not locate element with index 0; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<arg>${to_account}</arg>
+<arg>${to_index}</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="NOT RUN" start="2026-06-19T22:28:10.286041" elapsed="0.000033"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${transfer_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-19T22:28:10.286164" elapsed="0.000022"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Transfer Complete!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-06-19T22:28:10.286267" elapsed="0.000020"/>
+</kw>
+<arg>100</arg>
+<arg>0</arg>
+<arg>1</arg>
+<status status="FAIL" start="2026-06-19T22:28:09.061647" elapsed="1.224754">NoSuchElementException: Message: Could not locate element with index 0; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</kw>
+<kw name="Transfer Funds" owner="api_keywords">
+<arg>50</arg>
+<arg>1</arg>
+<arg>2</arg>
+<status status="NOT RUN" start="2026-06-19T22:28:10.286936" elapsed="0.000035"/>
+</kw>
+<kw name="Close Browser Now" owner="common_keywords">
+<status status="NOT RUN" start="2026-06-19T22:28:10.287355" elapsed="0.000030"/>
+</kw>
+<kw name="Get All Balances After Transfers" owner="api_keywords">
+<status status="NOT RUN" start="2026-06-19T22:28:10.287705" elapsed="0.000031"/>
+</kw>
+<kw name="Verify Multiple Transfer Balances" owner="api_keywords">
+<status status="NOT RUN" start="2026-06-19T22:28:10.288057" elapsed="0.000029"/>
+</kw>
+<status status="FAIL" start="2026-06-19T22:27:56.356760" elapsed="13.931676">NoSuchElementException: Message: Could not locate element with index 0; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</test>
+<status status="FAIL" start="2026-06-19T22:27:53.377457" elapsed="16.911836"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC-E2E-01" id="s1" pass="0" fail="1" skip="0">TC-E2E-01</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

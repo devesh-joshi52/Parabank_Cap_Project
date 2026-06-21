@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-19T22:33:16.261949" rpa="false" schemaversion="5">
+<suite id="s1" name="TC-E2E-01" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\tests\E2E\TC-E2E-01.robot">
+<kw name="Get Customer Id" owner="api_keywords" type="SETUP">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-06-19T22:33:17.372162" level="INFO">Creating Session using : alias=bank, url=https://parabank.parasoft.com/parabank/services/bank, headers={'Accept': 'application/json'},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>bank</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<arg>headers={'Accept':'application/json'}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-06-19T22:33:17.370885" elapsed="0.001806"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-06-19T22:33:18.482620" level="INFO">GET Request : url=https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale 
+ path_url=/parabank/services/bank/login/Onepiece/laughtale 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': 'application/json', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-06-19T22:33:18.483240" level="INFO">GET Response : url=https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale 
+ status=200, reason=OK 
+ headers={'Date': 'Fri, 19 Jun 2026 17:03:16 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'X-Content-Type-Options': 'nosniff', 'Content-Encoding': 'gzip', 'CF-RAY': 'a0e41b2cfa63cf38-DEL'} 
+ body={"id":12656,"firstName":"Zoro","lastName":"Roronowa","address":{"street":"Grandline","city":"Underworld","state":"Elbaf","zipCode":"311001"},"phoneNumber":"8853678533","ssn":"123456"} 
+ </msg>
+<msg time="2026-06-19T22:33:18.483645" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>bank</arg>
+<arg>/login/${username}/${password}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-06-19T22:33:17.373144" elapsed="1.110593"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-06-19T22:33:18.486323" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-06-19T22:33:18.484252" elapsed="0.002284"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:33:18.488921" level="INFO">${body} = {'id': 12656, 'firstName': 'Zoro', 'lastName': 'Roronowa', 'address': {'street': 'Grandline', 'city': 'Underworld', 'state': 'Elbaf', 'zipCode': '311001'}, 'phoneNumber': '8853678533', 'ssn': '123456'...</msg>
+<var>${body}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:33:18.486932" elapsed="0.002090"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${body}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-06-19T22:33:18.489435" elapsed="0.001069"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:33:18.491838" level="INFO">${customerID} = 12656</msg>
+<var>${customerID}</var>
+<arg>${body}[id]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:33:18.490971" elapsed="0.000951"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:33:18.493188" level="INFO">${Customer_Id} = 12656</msg>
+<arg>${Customer_Id}</arg>
+<arg>${customerID}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:33:18.492337" elapsed="0.000972"/>
+</kw>
+<status status="PASS" start="2026-06-19T22:33:17.369815" elapsed="1.123805"/>
+</kw>
+<test id="s1-t1" name="TC-E2E-05 Many Transfers In A Row API Balances Stay Correct" line="10">
+<kw name="Get All Balances Before Transfers" owner="api_keywords">
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-06-19T22:33:19.235015" level="INFO">GET Request : url=https://parabank.parasoft.com/parabank/services/bank/customers/12656/accounts 
+ path_url=/parabank/services/bank/customers/12656/accounts 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': 'application/json', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-06-19T22:33:19.235169" level="INFO">GET Response : url=https://parabank.parasoft.com/parabank/services/bank/customers/12656/accounts 
+ status=200, reason=OK 
+ headers={'Date': 'Fri, 19 Jun 2026 17:03:17 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'X-Content-Type-Options': 'nosniff', 'Content-Encoding': 'gzip', 'CF-RAY': 'a0e41b312fcecf38-DEL'} 
+ body=[{"id":13788,"customerId":12656,"type":"CHECKING","balance":515.50}] 
+ </msg>
+<msg time="2026-06-19T22:33:19.235414" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>bank</arg>
+<arg>/customers/${Customer_Id}/accounts</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-06-19T22:33:18.496395" elapsed="0.739062"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:33:19.236916" level="INFO">${body} = [{'id': 13788, 'customerId': 12656, 'type': 'CHECKING', 'balance': 515.5}]</msg>
+<var>${body}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:33:19.235754" elapsed="0.001220"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:33:19.237629" level="INFO">${accA_before} = 515.5</msg>
+<var>${accA_before}</var>
+<arg>${body}[0][balance]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-19T22:33:19.237199" elapsed="0.000470"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:33:19.238189" level="FAIL">List '${body}' has no item in index 1.</msg>
+<var>${accB_before}</var>
+<arg>${body}[1][balance]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="FAIL" start="2026-06-19T22:33:19.237850" elapsed="0.000398">List '${body}' has no item in index 1.</status>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${accC_before}</var>
+<arg>${body}[2][balance]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-19T22:33:19.238419" elapsed="0.000037"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<arg>${accA_before}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="NOT RUN" start="2026-06-19T22:33:19.238614" elapsed="0.000034"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<arg>${accB_before}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="NOT RUN" start="2026-06-19T22:33:19.238780" elapsed="0.000037"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<arg>${accC_before}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="NOT RUN" start="2026-06-19T22:33:19.238978" elapsed="0.000043"/>
+</kw>
+<status status="FAIL" start="2026-06-19T22:33:18.495864" elapsed="0.743358">List '${body}' has no item in index 1.</status>
+</kw>
+<kw name="Login With Valid User" owner="common_keywords">
+<status status="NOT RUN" start="2026-06-19T22:33:19.240402" elapsed="0.000414"/>
+</kw>
+<kw name="Transfer Funds" owner="api_keywords">
+<arg>100</arg>
+<arg>0</arg>
+<arg>1</arg>
+<status status="NOT RUN" start="2026-06-19T22:33:19.241803" elapsed="0.000094"/>
+</kw>
+<kw name="Transfer Funds" owner="api_keywords">
+<arg>50</arg>
+<arg>1</arg>
+<arg>2</arg>
+<status status="NOT RUN" start="2026-06-19T22:33:19.242672" elapsed="0.000075"/>
+</kw>
+<kw name="Close Browser Now" owner="common_keywords">
+<status status="NOT RUN" start="2026-06-19T22:33:19.243248" elapsed="0.000051"/>
+</kw>
+<kw name="Get All Balances After Transfers" owner="api_keywords">
+<status status="NOT RUN" start="2026-06-19T22:33:19.244016" elapsed="0.000088"/>
+</kw>
+<kw name="Verify Multiple Transfer Balances" owner="api_keywords">
+<status status="NOT RUN" start="2026-06-19T22:33:19.245539" elapsed="0.000122"/>
+</kw>
+<status status="FAIL" start="2026-06-19T22:33:18.493820" elapsed="0.752765">List '${body}' has no item in index 1.</status>
+</test>
+<status status="FAIL" start="2026-06-19T22:33:16.264180" elapsed="2.984178"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC-E2E-01" id="s1" pass="0" fail="1" skip="0">TC-E2E-01</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

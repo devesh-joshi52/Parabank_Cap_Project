@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-20T12:43:44.565659" rpa="false" schemaversion="5">
+<suite id="s1" name="Data Driven Csv" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\data_driven_csv.robot">
+<test id="s1-t1" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.542368" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.542654" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.541956" elapsed="0.132864">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.675306" elapsed="0.000096"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.675703" elapsed="0.000071"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.676057" elapsed="0.000065"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.539303" elapsed="0.137122">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.677971" elapsed="0.000423"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.535385" elapsed="0.143970">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t2" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.690376" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.690611" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.690064" elapsed="0.002488">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.693030" elapsed="0.000108"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.693440" elapsed="0.000076"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.693762" elapsed="0.000064"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.689274" elapsed="0.004840">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.696716" elapsed="0.000436"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.682223" elapsed="0.019513">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t3" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.712601" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.712826" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.712243" elapsed="0.002445">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.715106" elapsed="0.000097"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.715518" elapsed="0.000064"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.715806" elapsed="0.000060"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.711519" elapsed="0.004620">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.718927" elapsed="0.000365"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.704363" elapsed="0.016316">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t4" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.753437" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.753640" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.753117" elapsed="0.006174">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.759736" elapsed="0.000094"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.760093" elapsed="0.000070"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.760404" elapsed="0.000061"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.749944" elapsed="0.010793">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.762075" elapsed="0.000466"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.739704" elapsed="0.024504">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t5" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.784732" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.785007" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.784002" elapsed="0.003003">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.787924" elapsed="0.000139"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.788855" elapsed="0.000142"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.789903" elapsed="0.000135"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.782462" elapsed="0.007897">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.792578" elapsed="0.000349"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.772361" elapsed="0.021491">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t6" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.809773" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.810152" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.809294" elapsed="0.004111">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.814210" elapsed="0.000142"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.814653" elapsed="0.000071"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.815003" elapsed="0.000064"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.808177" elapsed="0.007290">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.817462" elapsed="0.000467"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.795409" elapsed="0.024110">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t7" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.830669" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.830892" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.830383" elapsed="0.002514">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.833348" elapsed="0.000100"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.833700" elapsed="0.000061"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.834029" elapsed="0.000062"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.829576" elapsed="0.004774">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.835661" elapsed="0.000372"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.824077" elapsed="0.013286">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t8" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.846627" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.846894" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.846311" elapsed="0.003221">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.849996" elapsed="0.000096"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.850349" elapsed="0.000067"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.850642" elapsed="0.000060"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.845570" elapsed="0.005437">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.852309" elapsed="0.000356"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.839309" elapsed="0.015346">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t9" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.861827" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.862158" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.861325" elapsed="0.002754">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.865375" elapsed="0.000328"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.866188" elapsed="0.000200"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.866706" elapsed="0.000070"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.860636" elapsed="0.006407">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.868546" elapsed="0.000373"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.856639" elapsed="0.014575">Setup failed:
+No browser is open.</status>
+</test>
+<test id="s1-t10" name="Test Case For Data Driven" line="28">
+<kw name="Navigate To Parabank Register Page" type="SETUP">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:43:45.879873" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-06-20T12:43:45.880276" level="FAIL">No browser is open.</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2026-06-20T12:43:45.879267" elapsed="0.003850">No browser is open.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.883635" elapsed="0.000122"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.884091" elapsed="0.000076"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//a[text()="Register"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-20T12:43:45.884405" elapsed="0.000063"/>
+</kw>
+<status status="FAIL" start="2026-06-20T12:43:45.878540" elapsed="0.006195">No browser is open.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:43:45.886121" elapsed="0.000394"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:43:45.873855" elapsed="0.013430">Setup failed:
+No browser is open.</status>
+</test>
+<status status="FAIL" start="2026-06-20T12:43:44.570323" elapsed="1.318950"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="10" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="10" skip="0">datadriver</stat>
+</tag>
+<suite>
+<stat name="Data Driven Csv" id="s1" pass="0" fail="10" skip="0">Data Driven Csv</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-20T12:43:45.682573" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:43:45.704631" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:43:45.741828" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:43:45.772521" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:43:45.795619" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:43:45.824221" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:43:45.839448" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:43:45.856769" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:43:45.874061" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+</errors>
+</robot>

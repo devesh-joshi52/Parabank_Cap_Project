@@ -1,0 +1,11 @@
+qa:
+  baseurl:  'https://parabank.parasoft.com'
+  username: ''
+  password: ''
+  user_password: ''
+
+dev:
+  baseurl:  'https://parabank.parasoft.com'
+  ph_no: ''
+  user_email: ''
+  user_password: ''

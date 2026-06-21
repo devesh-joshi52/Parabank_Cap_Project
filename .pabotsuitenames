@@ -1,0 +1,20 @@
+datasources:09b37d9a6507ee5a92a8171783205bd8178dbc16
+commandlineoptions:5ea3922db11a42de3fa4c89e9d9f06972f891d9e
+suitesfrom:no-suites-from-option
+file:6d9f5e919c6b4a2013ac2a9f33273dc219ff5593
+--suite Tests.1-Regestration.Regestration
+--suite Tests.2-Login.Test Login
+--suite Tests.3-Account Creation.Test Open Account
+--suite Tests.4-Transfer.Test Transfer Funds
+--suite Tests.4-Transfer.Test Transfer Without Login
+--suite Tests.5-API.TC-API-01
+--suite Tests.5-API.TC-API-02
+--suite Tests.5-API.TC-API-03
+--suite Tests.5-API.TC-API-04
+--suite Tests.5-API.TC-API-05
+--suite Tests.5-API.TC-API-06
+--suite Tests.5-API.TC-API-07
+--suite Tests.5-API.TC-API-NEG-01
+--suite Tests.5-API.TC-API-NEG-02
+--suite Tests.6-E2E.TC-E2E-01
+--suite Tests.6-E2E.TC-E2E-02

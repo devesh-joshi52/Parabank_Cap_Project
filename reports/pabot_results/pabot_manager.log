@@ -1,0 +1,238 @@
+[INFO]    Initialized logging in reports\pabot_results
+[INFO]    Robot Framework remote server at 127.0.0.1:8270 started.
+[DEBUG]   Storing .pabotsuitenames file
+[DEBUG]   2026-06-21 03:12:36.157038 [PID:15352] [2] [ID:1] EXECUTING Tests.2-Login.Test Login
+[DEBUG]   2026-06-21 03:12:36.157444 [PID:9840] [0] [ID:0] EXECUTING Tests.1-Regestration.Regestration
+[DEBUG]   2026-06-21 03:12:36.157650 [PID:17536] [1] [ID:2] EXECUTING Tests.3-Account Creation.Test Open Account
+[DEBUG]   2026-06-21 03:12:41.177830 [PID:17536] [1] [ID:2] still running Tests.3-Account Creation.Test Open Account after 5.0s
+[DEBUG]   2026-06-21 03:12:41.180281 [PID:9840] [0] [ID:0] still running Tests.1-Regestration.Regestration after 5.0s
+[DEBUG]   2026-06-21 03:12:41.180400 [PID:15352] [2] [ID:1] still running Tests.2-Login.Test Login after 5.0s
+[DEBUG]   2026-06-21 03:12:51.368208 [PID:17536] [1] [ID:2] still running Tests.3-Account Creation.Test Open Account after 15.0s
+[DEBUG]   2026-06-21 03:12:51.556625 [PID:15352] [2] [ID:1] still running Tests.2-Login.Test Login after 15.0s
+[DEBUG]   2026-06-21 03:12:51.584240 [PID:9840] [0] [ID:0] still running Tests.1-Regestration.Regestration after 15.0s
+[INFO]    2026-06-21 03:13:06.480261 [PID:17536] [1] [ID:2] Execution failed in Tests.3-Account Creation.Test Open Account with 3 failing test(s)
+==============================================================================
+Tests
+==============================================================================
+Tests.3-Account Creation
+==============================================================================
+Tests.3-Account Creation.Test Open Account
+==============================================================================
+User not found. Registering again...
+TC-AC-UI-01 Open New Savings Account                                  | FAIL |
+Parent suite setup failed:
+Element with locator 'xpath=//a[text()='Log Out']' not found.
+------------------------------------------------------------------------------
+TC-AC-UI-02 Open New Checking Account                                 | FAIL |
+Parent suite setup failed:
+Element with locator 'xpath=//a[text()='Log Out']' not found.
+------------------------------------------------------------------------------
+TC-AC-UI-03 Verify Account Number Generation                          | FAIL |
+Parent suite setup failed:
+Element with locator 'xpath=//a[text()='Log Out']' not found.
+------------------------------------------------------------------------------
+Tests.3-Account Creation.Test Open Account                            | FAIL |
+Suite setup failed:
+Element with locator 'xpath=//a[text()='Log Out']' not found.
+
+3 tests, 0 passed, 3 failed
+==============================================================================
+Tests.3-Account Creation                                              | FAIL |
+3 tests, 0 passed, 3 failed
+==============================================================================
+Tests                                                                 | FAIL |
+3 tests, 0 passed, 3 failed
+==============================================================================
+Output:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\pabot_results\2\output.xml
+[DEBUG]   2026-06-21 03:13:06.493609 [PID:28804] [0] [ID:3] EXECUTING Tests.4-Transfer.Test Transfer Funds
+[DEBUG]   2026-06-21 03:13:06.915428 [PID:9840] [0] [ID:0] still running Tests.1-Regestration.Regestration after 30.0s
+[DEBUG]   2026-06-21 03:13:06.967970 [PID:15352] [2] [ID:1] still running Tests.2-Login.Test Login after 30.0s
+[DEBUG]   2026-06-21 03:13:11.669469 [PID:28804] [0] [ID:3] still running Tests.4-Transfer.Test Transfer Funds after 5.0s
+[INFO]    2026-06-21 03:13:11.968649 [PID:15352] [2] [ID:1] Execution failed in Tests.2-Login.Test Login with 1 failing test(s)
+==============================================================================
+Tests
+==============================================================================
+Tests.2-Login
+==============================================================================
+Tests.2-Login.Test Login
+==============================================================================
+TC-LOG-UI-01 Login With Valid Credentials                             | FAIL |
+Text 'Accounts Overview' did not appear in 10 seconds.
+------------------------------------------------------------------------------
+TC-LOG-NEG-01 Login With Invalid Password                             | PASS |
+------------------------------------------------------------------------------
+TC-LOG-NEG-02 Login With Empty Username                               | PASS |
+------------------------------------------------------------------------------
+TC-LOG-NEG-03 Login With Empty Password                               | PASS |
+------------------------------------------------------------------------------
+Tests.2-Login.Test Login                                              | FAIL |
+4 tests, 3 passed, 1 failed
+==============================================================================
+Tests.2-Login                                                         | FAIL |
+4 tests, 3 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+4 tests, 3 passed, 1 failed
+==============================================================================
+Output:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\pabot_results\1\output.xml
+[DEBUG]   2026-06-21 03:13:12.154889 [PID:28136] [1] [ID:4] EXECUTING Tests.4-Transfer.Test Transfer Without Login
+[INFO]    2026-06-21 03:13:13.449025 [PID:9840] [0] [ID:0] PASSED Tests.1-Regestration.Regestration in 37.3 seconds
+[DEBUG]   2026-06-21 03:13:13.556462 [PID:15860] [2] [ID:5] EXECUTING Tests.5-API.TC-API-01
+[DEBUG]   2026-06-21 03:13:19.964322 [PID:15860] [2] [ID:5] still running Tests.5-API.TC-API-01 after 5.0s
+[DEBUG]   2026-06-21 03:13:21.711727 [PID:28136] [1] [ID:4] still running Tests.4-Transfer.Test Transfer Without Login after 5.0s
+[DEBUG]   2026-06-21 03:13:22.815143 [PID:28804] [0] [ID:3] still running Tests.4-Transfer.Test Transfer Funds after 15.0s
+[INFO]    2026-06-21 03:13:28.086394 [PID:15860] [2] [ID:5] PASSED Tests.5-API.TC-API-01 in 14.6 seconds
+[DEBUG]   2026-06-21 03:13:28.160544 [PID:27060] [0] [ID:6] EXECUTING Tests.5-API.TC-API-02
+[DEBUG]   2026-06-21 03:13:31.769023 [PID:28136] [1] [ID:4] still running Tests.4-Transfer.Test Transfer Without Login after 15.0s
+[INFO]    2026-06-21 03:13:31.821159 [PID:27060] [0] [ID:6] PASSED Tests.5-API.TC-API-02 in 3.7 seconds
+[DEBUG]   2026-06-21 03:13:31.831703 [PID:19532] [1] [ID:7] EXECUTING Tests.5-API.TC-API-03
+[INFO]    2026-06-21 03:13:35.065583 [PID:19532] [1] [ID:7] PASSED Tests.5-API.TC-API-03 in 3.2 seconds
+[DEBUG]   2026-06-21 03:13:35.094569 [PID:22760] [2] [ID:8] EXECUTING Tests.5-API.TC-API-04
+[INFO]    2026-06-21 03:13:37.204893 [PID:28136] [1] [ID:4] PASSED Tests.4-Transfer.Test Transfer Without Login in 25.2 seconds
+[DEBUG]   2026-06-21 03:13:37.223768 [PID:4888] [0] [ID:9] EXECUTING Tests.5-API.TC-API-05
+[DEBUG]   2026-06-21 03:13:37.920288 [PID:28804] [0] [ID:3] still running Tests.4-Transfer.Test Transfer Funds after 30.0s
+[INFO]    2026-06-21 03:13:38.330678 [PID:22760] [2] [ID:8] PASSED Tests.5-API.TC-API-04 in 3.2 seconds
+[DEBUG]   2026-06-21 03:13:38.342733 [PID:18384] [1] [ID:10] EXECUTING Tests.5-API.TC-API-06
+[DEBUG]   2026-06-21 03:13:42.391545 [PID:4888] [0] [ID:9] still running Tests.5-API.TC-API-05 after 5.0s
+[DEBUG]   2026-06-21 03:13:43.532771 [PID:18384] [1] [ID:10] still running Tests.5-API.TC-API-06 after 5.0s
+[INFO]    2026-06-21 03:13:47.004160 [PID:28804] [0] [ID:3] Execution failed in Tests.4-Transfer.Test Transfer Funds with 2 failing test(s)
+==============================================================================
+Tests
+==============================================================================
+Tests.4-Transfer
+==============================================================================
+Tests.4-Transfer.Test Transfer Funds
+==============================================================================
+Login Successful
+TC-TF-UI-01                                                           | FAIL |
+NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+------------------------------------------------------------------------------
+TC-TF-UI-02 Verify Transfer Confirmation Details                      | FAIL |
+NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+------------------------------------------------------------------------------
+Tests.4-Transfer.Test Transfer Funds                                  | FAIL |
+2 tests, 0 passed, 2 failed
+==============================================================================
+Tests.4-Transfer                                                      | FAIL |
+2 tests, 0 passed, 2 failed
+==============================================================================
+Tests                                                                 | FAIL |
+2 tests, 0 passed, 2 failed
+==============================================================================
+Output:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\pabot_results\3\output.xml
+[DEBUG]   2026-06-21 03:13:47.014646 [PID:28872] [2] [ID:11] EXECUTING Tests.5-API.TC-API-07
+[INFO]    2026-06-21 03:13:50.255575 [PID:28872] [2] [ID:11] Execution failed in Tests.5-API.TC-API-07 with 1 failing test(s)
+==============================================================================
+Tests
+==============================================================================
+Tests.5-API
+==============================================================================
+Tests.5-API.TC-API-07
+==============================================================================
+{'id': 15431, 'firstName': 'Zoro', 'lastName': 'Roronowa', 'address': {'street': 'Grandline', 'city': 'Underworld', 'state': 'Elbaf', 'zipCode': '311001'}, 'phoneNumber': '8853678533', 'ssn': '123456'}
+TC-API-07 Transfer Debit Equals Credit No Money Lost                  Source Balance Before Transfer: 515.5
+| FAIL |
+List '${body}' has no item in index 1.
+------------------------------------------------------------------------------
+Tests.5-API.TC-API-07                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests.5-API                                                           | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\pabot_results\11\output.xml
+[DEBUG]   2026-06-21 03:13:50.267053 [PID:25644] [0] [ID:12] EXECUTING Tests.5-API.TC-API-NEG-01
+[DEBUG]   2026-06-21 03:13:52.582329 [PID:4888] [0] [ID:9] still running Tests.5-API.TC-API-05 after 15.0s
+[INFO]    2026-06-21 03:13:53.144768 [PID:25644] [0] [ID:12] PASSED Tests.5-API.TC-API-NEG-01 in 2.9 seconds
+[DEBUG]   2026-06-21 03:13:53.157641 [PID:19256] [1] [ID:13] EXECUTING Tests.5-API.TC-API-NEG-02
+[DEBUG]   2026-06-21 03:13:53.686835 [PID:18384] [1] [ID:10] still running Tests.5-API.TC-API-06 after 15.0s
+[INFO]    2026-06-21 03:13:54.116486 [PID:18384] [1] [ID:10] Execution failed in Tests.5-API.TC-API-06 with 1 failing test(s)
+==============================================================================
+Tests
+==============================================================================
+Tests.5-API
+==============================================================================
+Tests.5-API.TC-API-06
+==============================================================================
+{'id': 15431, 'firstName': 'Zoro', 'lastName': 'Roronowa', 'address': {'street': 'Grandline', 'city': 'Underworld', 'state': 'Elbaf', 'zipCode': '311001'}, 'phoneNumber': '8853678533', 'ssn': '123456'}
+TC-API-06 Check Destination Account is Credited After Transfer        Login Successful
+| FAIL |
+List '${body}' has no item in index 1.
+------------------------------------------------------------------------------
+Tests.5-API.TC-API-06                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests.5-API                                                           | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\pabot_results\10\output.xml
+[DEBUG]   2026-06-21 03:13:54.125897 [PID:26380] [2] [ID:14] EXECUTING Tests.6-E2E.TC-E2E-01
+[INFO]    2026-06-21 03:13:56.074566 [PID:19256] [1] [ID:13] PASSED Tests.5-API.TC-API-NEG-02 in 2.9 seconds
+[DEBUG]   2026-06-21 03:13:56.083697 [PID:9416] [0] [ID:15] EXECUTING Tests.6-E2E.TC-E2E-02
+[INFO]    2026-06-21 03:13:58.370793 [PID:4888] [0] [ID:9] Execution failed in Tests.5-API.TC-API-05 with 1 failing test(s)
+==============================================================================
+Tests
+==============================================================================
+Tests.5-API
+==============================================================================
+Tests.5-API.TC-API-05
+==============================================================================
+{'id': 15431, 'firstName': 'Zoro', 'lastName': 'Roronowa', 'address': {'street': 'Grandline', 'city': 'Underworld', 'state': 'Elbaf', 'zipCode': '311001'}, 'phoneNumber': '8853678533', 'ssn': '123456'}
+TC-API-05 Check Source Account is Debited After Transfer              Login Successful
+Source Balance Before Transfer: 515.5
+| FAIL |
+NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+------------------------------------------------------------------------------
+Tests.5-API.TC-API-05                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests.5-API                                                           | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\pabot_results\9\output.xml
+[INFO]    2026-06-21 03:13:58.864486 [PID:9416] [0] [ID:15] Execution failed in Tests.6-E2E.TC-E2E-02 with 1 failing test(s)
+==============================================================================
+Tests
+==============================================================================
+Tests.6-E2E
+==============================================================================
+Tests.6-E2E.TC-E2E-02
+==============================================================================
+{'id': 15431, 'firstName': 'Zoro', 'lastName': 'Roronowa', 'address': {'street': 'Grandline', 'city': 'Underworld', 'state': 'Elbaf', 'zipCode': '311001'}, 'phoneNumber': '8853678533', 'ssn': '123456'}
+TC-E2E-02 Many Transfers In A Row API Balances Stay Correct           | FAIL |
+List '${body}' has no item in index 1.
+------------------------------------------------------------------------------
+Tests.6-E2E.TC-E2E-02                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests.6-E2E                                                           | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\pabot_results\15\output.xml
+[DEBUG]   2026-06-21 03:13:59.261720 [PID:26380] [2] [ID:14] still running Tests.6-E2E.TC-E2E-01 after 5.0s
+[DEBUG]   2026-06-21 03:14:09.306393 [PID:26380] [2] [ID:14] still running Tests.6-E2E.TC-E2E-01 after 15.0s
+[INFO]    2026-06-21 03:14:14.899342 [PID:26380] [2] [ID:14] PASSED Tests.6-E2E.TC-E2E-01 in 20.8 seconds
+[INFO]    25 tests, 15 passed, 10 failed, 0 skipped.
+[INFO]    ===================================================
+[INFO]    Output:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\output.xml
+[INFO]    Log:     C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\log.html
+[INFO]    Report:  C:\Users\jdeve\OneDrive\Desktop\ParaBank\reports\report.html
+[DEBUG]   Finalizing Pabot execution...
+[DEBUG]   Stopping PabotLib process
+[INFO]    Robot Framework remote server at 127.0.0.1:8270 stopped.
+[DEBUG]   PabotLib process stopped
+[INFO]    Total testing: 4 minutes 23.30 seconds
+[INFO]    Elapsed time:  1 minute 44.31 seconds
+[DEBUG]   Logs flushed successfully.

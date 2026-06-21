@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-20T01:54:18.720971" rpa="false" schemaversion="5">
+<suite id="s1" name="TC-E2E-01" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\tests\E2E\TC-E2E-01.robot">
+<kw name="Login With Valid User" owner="common_keywords" type="SETUP">
+<kw name="Open Browser To ParaBank" owner="common_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:19.590186" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T01:54:19.589945" elapsed="4.604213"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T01:54:24.194539" elapsed="0.042877"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T01:54:24.237702" elapsed="0.001692"/>
+</kw>
+<status status="PASS" start="2026-06-20T01:54:19.589255" elapsed="4.650313"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:24.240388" level="INFO">Typing text 'Onepiece' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T01:54:24.239800" elapsed="0.141823"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:24.382090" level="INFO">Typing text 'laughtale' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T01:54:24.381821" elapsed="0.092753"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:24.474991" level="INFO">Clicking button 'xpath=//input[@value='Log In']'.</msg>
+<arg>xpath=//input[@value='Log In']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T01:54:24.474792" elapsed="0.985123"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Accounts Overview</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-20T01:54:25.460224" elapsed="0.015934"/>
+</kw>
+<status status="PASS" start="2026-06-20T01:54:19.588500" elapsed="5.887798"/>
+</kw>
+<test id="s1-t1" name="TC-E2E-01 Create Account From UI Check Type And Balance In API" line="11">
+<kw name="Open New Account" owner="OpenAccountPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:25.477732" level="INFO">Clicking link 'Open New Account'.</msg>
+<arg>Open New Account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T01:54:25.477534" elapsed="0.419566"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:25.897626" level="INFO">Selecting options from selection list 'id=type' by label CHECKING.</msg>
+<arg>id=type</arg>
+<arg>${account_type}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2026-06-20T01:54:25.897322" elapsed="0.047075"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-20T01:54:27.945401" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-20T01:54:25.944592" elapsed="2.000945"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:27.945940" level="INFO">Clicking button 'xpath=//input[@value='Open New Account']'.</msg>
+<arg>xpath=//input[@value='Open New Account']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T01:54:27.945737" elapsed="0.095751"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-20T01:54:31.042295" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-20T01:54:28.041690" elapsed="3.000736"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Account Opened!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-20T01:54:31.042614" elapsed="0.010957"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:31.062424" level="INFO">Current page contains element 'id=newAccountId'.</msg>
+<arg>id=newAccountId</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-06-20T01:54:31.053777" elapsed="0.008742"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T01:54:31.082845" level="INFO">${account_id} = 15453</msg>
+<var>${account_id}</var>
+<arg>id=newAccountId</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T01:54:31.062690" elapsed="0.020201"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-20T01:54:31.084450" level="INFO">${UI_Account_ID} = 15453</msg>
+<arg>${UI_Account_ID}</arg>
+<arg>${account_id}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-20T01:54:31.083083" elapsed="0.001487"/>
+</kw>
+<arg>CHECKING</arg>
+<status status="PASS" start="2026-06-20T01:54:25.477180" elapsed="5.607515"/>
+</kw>
+<kw name="Get Customer Id" owner="api_keywords">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-06-20T01:54:31.086402" level="INFO">Creating Session using : alias=bank, url=https://parabank.parasoft.com/parabank/services/bank, headers={'Accept': 'application/json'},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>bank</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<arg>headers={'Accept':'application/json'}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-06-20T01:54:31.085441" elapsed="0.001516"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-06-20T01:54:32.022969" level="INFO">GET Request : url=https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale 
+ path_url=/parabank/services/bank/login/Onepiece/laughtale 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': 'application/json', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-06-20T01:54:32.023120" level="INFO">GET Response : url=https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale 
+ status=200, reason=OK 
+ headers={'Date': 'Fri, 19 Jun 2026 20:24:30 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'X-Content-Type-Options': 'nosniff', 'Content-Encoding': 'gzip', 'CF-RAY': 'a0e541ef6a40793b-AMD'} 
+ body={"id":13211,"firstName":"Zoro","lastName":"Roronowa","address":{"street":"Grandline","city":"Underworld","state":"Elbaf","zipCode":"311001"},"phoneNumber":"8853678533","ssn":"123456"} 
+ </msg>
+<msg time="2026-06-20T01:54:32.023253" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>bank</arg>
+<arg>/login/${username}/${password}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-06-20T01:54:31.087167" elapsed="0.936112"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.024080" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.023442" elapsed="0.001156"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.025504" level="INFO">${body} = {'id': 13211, 'firstName': 'Zoro', 'lastName': 'Roronowa', 'address': {'street': 'Grandline', 'city': 'Underworld', 'state': 'Elbaf', 'zipCode': '311001'}, 'phoneNumber': '8853678533', 'ssn': '123456'...</msg>
+<var>${body}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.024779" elapsed="0.000756"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${body}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.025679" elapsed="0.000363"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.026420" level="INFO">${customerID} = 13211</msg>
+<var>${customerID}</var>
+<arg>${body}[id]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.026164" elapsed="0.000282"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.026817" level="INFO">${Customer_Id} = 13211</msg>
+<arg>${Customer_Id}</arg>
+<arg>${customerID}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.026558" elapsed="0.000298"/>
+</kw>
+<status status="PASS" start="2026-06-20T01:54:31.085186" elapsed="0.941731"/>
+</kw>
+<kw name="Verify Account Created From UI Exists In API" owner="api_keywords">
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-06-20T01:54:32.319371" level="INFO">GET Request : url=https://parabank.parasoft.com/parabank/services/bank/customers/13211/accounts 
+ path_url=/parabank/services/bank/customers/13211/accounts 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': 'application/json', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-06-20T01:54:32.319465" level="INFO">GET Response : url=https://parabank.parasoft.com/parabank/services/bank/customers/13211/accounts 
+ status=200, reason=OK 
+ headers={'Date': 'Fri, 19 Jun 2026 20:24:30 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'X-Content-Type-Options': 'nosniff', 'Content-Encoding': 'gzip', 'CF-RAY': 'a0e541f44cbb793b-AMD'} 
+ body=[{"id":14787,"customerId":13211,"type":"CHECKING","balance":-284.50},{"id":14898,"customerId":13211,"type":"SAVINGS","balance":300.00},{"id":15009,"customerId":13211,"type":"CHECKING","balance":100.00},{"id":15120,"customerId":13211,"type":"SAVINGS","balance":100.00},{"id":15231,"customerId":13211,"type":"SAVINGS","balance":100.00},{"id":15342,"customerId":13211,"type":"CHECKING","balance":100.00},{"id":15453,"customerId":13211,"type":"CHECKING","balance":100.00}] 
+ </msg>
+<msg time="2026-06-20T01:54:32.319590" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>bank</arg>
+<arg>/customers/${Customer_Id}/accounts</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.027640" elapsed="0.291975"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.320439" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.319779" elapsed="0.000745"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.321434" level="INFO">${body} = [{'id': 14787, 'customerId': 13211, 'type': 'CHECKING', 'balance': -284.5}, {'id': 14898, 'customerId': 13211, 'type': 'SAVINGS', 'balance': 300.0}, {'id': 15009, 'customerId': 13211, 'type': 'CHECKIN...</msg>
+<var>${body}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.320664" elapsed="0.000810"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.321901" level="INFO">${found} = False</msg>
+<var>${found}</var>
+<arg>${False}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.321631" elapsed="0.000296"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.322596" level="INFO">${id} = 14787</msg>
+<var>${id}</var>
+<arg>${account}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.322381" elapsed="0.000242"/>
+</kw>
+<if>
+<branch type="IF" condition="str($id) == str($UI_Account_ID)">
+<kw name="Get From Dictionary" owner="Collections">
+<var>${type}</var>
+<arg>${account}</arg>
+<arg>type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.323001" elapsed="0.000025"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<var>${balance}</var>
+<arg>${account}</arg>
+<arg>balance</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.323110" elapsed="0.000022"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${type}</arg>
+<arg>CHECKING</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.323219" elapsed="0.000022"/>
+</kw>
+<kw name="Convert To Number" owner="BuiltIn">
+<var>${balance_num}</var>
+<arg>${balance}</arg>
+<doc>Converts the given item to a floating point number.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.323322" elapsed="0.000021"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${balance_num} &gt;= 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.323419" elapsed="0.000021"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${found}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.323521" elapsed="0.000021"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.323626" elapsed="0.000022"/>
+</kw>
+<status status="NOT RUN" start="2026-06-20T01:54:32.322726" elapsed="0.000955"/>
+</branch>
+<status status="PASS" start="2026-06-20T01:54:32.322701" elapsed="0.001023"/>
+</if>
+<var name="${account}">{'id': 14787, 'customerId': 13211, 'type': 'CHECKING', 'balance': -284.5}</var>
+<status status="PASS" start="2026-06-20T01:54:32.322243" elapsed="0.001508"/>
+</iter>
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.324255" level="INFO">${id} = 14898</msg>
+<var>${id}</var>
+<arg>${account}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.324038" elapsed="0.000246"/>
+</kw>
+<if>
+<branch type="IF" condition="str($id) == str($UI_Account_ID)">
+<kw name="Get From Dictionary" owner="Collections">
+<var>${type}</var>
+<arg>${account}</arg>
+<arg>type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.324699" elapsed="0.000028"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<var>${balance}</var>
+<arg>${account}</arg>
+<arg>balance</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.324813" elapsed="0.000020"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${type}</arg>
+<arg>CHECKING</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.325300" elapsed="0.000037"/>
+</kw>
+<kw name="Convert To Number" owner="BuiltIn">
+<var>${balance_num}</var>
+<arg>${balance}</arg>
+<doc>Converts the given item to a floating point number.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.325432" elapsed="0.000024"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${balance_num} &gt;= 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.325538" elapsed="0.000021"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${found}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.325636" elapsed="0.000021"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.325735" elapsed="0.000021"/>
+</kw>
+<status status="NOT RUN" start="2026-06-20T01:54:32.324384" elapsed="0.001400"/>
+</branch>
+<status status="PASS" start="2026-06-20T01:54:32.324362" elapsed="0.001467"/>
+</if>
+<var name="${account}">{'id': 14898, 'customerId': 13211, 'type': 'SAVINGS', 'balance': 300.0}</var>
+<status status="PASS" start="2026-06-20T01:54:32.323941" elapsed="0.001916"/>
+</iter>
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.326485" level="INFO">${id} = 15009</msg>
+<var>${id}</var>
+<arg>${account}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.326129" elapsed="0.000389"/>
+</kw>
+<if>
+<branch type="IF" condition="str($id) == str($UI_Account_ID)">
+<kw name="Get From Dictionary" owner="Collections">
+<var>${type}</var>
+<arg>${account}</arg>
+<arg>type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.326910" elapsed="0.000026"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<var>${balance}</var>
+<arg>${account}</arg>
+<arg>balance</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.327036" elapsed="0.000023"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${type}</arg>
+<arg>CHECKING</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.327148" elapsed="0.000022"/>
+</kw>
+<kw name="Convert To Number" owner="BuiltIn">
+<var>${balance_num}</var>
+<arg>${balance}</arg>
+<doc>Converts the given item to a floating point number.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.327256" elapsed="0.000021"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${balance_num} &gt;= 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.327361" elapsed="0.000024"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${found}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.327469" elapsed="0.000021"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.327568" elapsed="0.000020"/>
+</kw>
+<status status="NOT RUN" start="2026-06-20T01:54:32.326638" elapsed="0.000979"/>
+</branch>
+<status status="PASS" start="2026-06-20T01:54:32.326610" elapsed="0.001044"/>
+</if>
+<var name="${account}">{'id': 15009, 'customerId': 13211, 'type': 'CHECKING', 'balance': 100.0}</var>
+<status status="PASS" start="2026-06-20T01:54:32.326042" elapsed="0.001637"/>
+</iter>
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.328141" level="INFO">${id} = 15120</msg>
+<var>${id}</var>
+<arg>${account}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.327946" elapsed="0.000220"/>
+</kw>
+<if>
+<branch type="IF" condition="str($id) == str($UI_Account_ID)">
+<kw name="Get From Dictionary" owner="Collections">
+<var>${type}</var>
+<arg>${account}</arg>
+<arg>type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.328496" elapsed="0.000025"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<var>${balance}</var>
+<arg>${account}</arg>
+<arg>balance</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.328604" elapsed="0.000022"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${type}</arg>
+<arg>CHECKING</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.328712" elapsed="0.000022"/>
+</kw>
+<kw name="Convert To Number" owner="BuiltIn">
+<var>${balance_num}</var>
+<arg>${balance}</arg>
+<doc>Converts the given item to a floating point number.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.328813" elapsed="0.000021"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${balance_num} &gt;= 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.328915" elapsed="0.000021"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${found}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.329016" elapsed="0.000021"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.329114" elapsed="0.000020"/>
+</kw>
+<status status="NOT RUN" start="2026-06-20T01:54:32.328251" elapsed="0.000912"/>
+</branch>
+<status status="PASS" start="2026-06-20T01:54:32.328233" elapsed="0.000965"/>
+</if>
+<var name="${account}">{'id': 15120, 'customerId': 13211, 'type': 'SAVINGS', 'balance': 100.0}</var>
+<status status="PASS" start="2026-06-20T01:54:32.327870" elapsed="0.001350"/>
+</iter>
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.329671" level="INFO">${id} = 15231</msg>
+<var>${id}</var>
+<arg>${account}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.329471" elapsed="0.000225"/>
+</kw>
+<if>
+<branch type="IF" condition="str($id) == str($UI_Account_ID)">
+<kw name="Get From Dictionary" owner="Collections">
+<var>${type}</var>
+<arg>${account}</arg>
+<arg>type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.330036" elapsed="0.000023"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<var>${balance}</var>
+<arg>${account}</arg>
+<arg>balance</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.330143" elapsed="0.000021"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${type}</arg>
+<arg>CHECKING</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.330244" elapsed="0.000021"/>
+</kw>
+<kw name="Convert To Number" owner="BuiltIn">
+<var>${balance_num}</var>
+<arg>${balance}</arg>
+<doc>Converts the given item to a floating point number.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.330347" elapsed="0.000021"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${balance_num} &gt;= 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.330524" elapsed="0.000024"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${found}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.330634" elapsed="0.000021"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.330736" elapsed="0.000021"/>
+</kw>
+<status status="NOT RUN" start="2026-06-20T01:54:32.329819" elapsed="0.000967"/>
+</branch>
+<status status="PASS" start="2026-06-20T01:54:32.329802" elapsed="0.001018"/>
+</if>
+<var name="${account}">{'id': 15231, 'customerId': 13211, 'type': 'SAVINGS', 'balance': 100.0}</var>
+<status status="PASS" start="2026-06-20T01:54:32.329390" elapsed="0.001453"/>
+</iter>
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.331278" level="INFO">${id} = 15342</msg>
+<var>${id}</var>
+<arg>${account}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.331076" elapsed="0.000229"/>
+</kw>
+<if>
+<branch type="IF" condition="str($id) == str($UI_Account_ID)">
+<kw name="Get From Dictionary" owner="Collections">
+<var>${type}</var>
+<arg>${account}</arg>
+<arg>type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.331592" elapsed="0.000024"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<var>${balance}</var>
+<arg>${account}</arg>
+<arg>balance</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.331699" elapsed="0.000046"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${type}</arg>
+<arg>CHECKING</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.331829" elapsed="0.000027"/>
+</kw>
+<kw name="Convert To Number" owner="BuiltIn">
+<var>${balance_num}</var>
+<arg>${balance}</arg>
+<doc>Converts the given item to a floating point number.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.331935" elapsed="0.000021"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${balance_num} &gt;= 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.332031" elapsed="0.000021"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${found}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.332129" elapsed="0.000020"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2026-06-20T01:54:32.332228" elapsed="0.000021"/>
+</kw>
+<status status="NOT RUN" start="2026-06-20T01:54:32.331386" elapsed="0.000892"/>
+</branch>
+<status status="PASS" start="2026-06-20T01:54:32.331363" elapsed="0.000956"/>
+</if>
+<var name="${account}">{'id': 15342, 'customerId': 13211, 'type': 'CHECKING', 'balance': 100.0}</var>
+<status status="PASS" start="2026-06-20T01:54:32.331000" elapsed="0.001342"/>
+</iter>
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.332776" level="INFO">${id} = 15453</msg>
+<var>${id}</var>
+<arg>${account}</arg>
+<arg>id</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.332576" elapsed="0.000225"/>
+</kw>
+<if>
+<branch type="IF" condition="str($id) == str($UI_Account_ID)">
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.333280" level="INFO">${type} = CHECKING</msg>
+<var>${type}</var>
+<arg>${account}</arg>
+<arg>type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.333094" elapsed="0.000214"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-06-20T01:54:32.333563" level="INFO">${balance} = 100.0</msg>
+<var>${balance}</var>
+<arg>${account}</arg>
+<arg>balance</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.333413" elapsed="0.000173"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${type}</arg>
+<arg>CHECKING</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.333681" elapsed="0.000333"/>
+</kw>
+<kw name="Convert To Number" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.334351" level="INFO">${balance_num} = 100.0</msg>
+<var>${balance_num}</var>
+<arg>${balance}</arg>
+<doc>Converts the given item to a floating point number.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.334130" elapsed="0.000245"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${balance_num} &gt;= 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.334465" elapsed="0.000365"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.335190" level="INFO">${found} = True</msg>
+<var>${found}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.334951" elapsed="0.000267"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<msg time="2026-06-20T01:54:32.335479" level="INFO">Exiting for loop altogether.</msg>
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.335321" elapsed="0.000233"/>
+</kw>
+<status status="PASS" start="2026-06-20T01:54:32.332877" elapsed="0.002722"/>
+</branch>
+<status status="PASS" start="2026-06-20T01:54:32.332859" elapsed="0.002793"/>
+</if>
+<var name="${account}">{'id': 15453, 'customerId': 13211, 'type': 'CHECKING', 'balance': 100.0}</var>
+<status status="PASS" start="2026-06-20T01:54:32.332506" elapsed="0.003173"/>
+</iter>
+<var>${account}</var>
+<value>@{body}</value>
+<status status="PASS" start="2026-06-20T01:54:32.322008" elapsed="0.013713"/>
+</for>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${found}</arg>
+<arg>msg=Matching account not found in API response</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.335860" elapsed="0.000701"/>
+</kw>
+<status status="PASS" start="2026-06-20T01:54:32.027411" elapsed="0.309244"/>
+</kw>
+<status status="PASS" start="2026-06-20T01:54:25.476399" elapsed="6.860816"/>
+</test>
+<kw name="Close Browser Now" owner="common_keywords" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-06-20T01:54:32.339848" elapsed="6.266843"/>
+</kw>
+<status status="PASS" start="2026-06-20T01:54:32.339622" elapsed="6.267222"/>
+</kw>
+<status status="PASS" start="2026-06-20T01:54:18.722740" elapsed="19.884148"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC-E2E-01" id="s1" pass="1" fail="0" skip="0">TC-E2E-01</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

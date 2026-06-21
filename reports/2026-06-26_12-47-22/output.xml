@@ -1,0 +1,1408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-20T12:47:23.965226" rpa="false" schemaversion="5">
+<suite id="s1" name="Data Driven Csv" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\data_driven_csv.robot">
+<test id="s1-t1" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:24.795535" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:47:24.794829" elapsed="8.838327"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:47:33.633769" elapsed="0.061577"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:47:33.695744" elapsed="0.002497"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:47:24.792872" elapsed="8.905646"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:33.703837" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:33.702673" elapsed="1.932844"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:35.637221" level="INFO">Typing text 'Luffy' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:35.636050" elapsed="0.184048"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:35.821468" level="INFO">Typing text 'Luffy' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:35.820839" elapsed="0.208523"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:36.030352" level="INFO">Typing text 'Monkey D.' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:36.029766" elapsed="0.218319"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:36.249336" level="INFO">Typing text 'Goa Kingdome' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:36.248566" elapsed="0.199290"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:36.449180" level="INFO">Typing text 'Windmill Village' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:36.448514" elapsed="0.189993"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:36.640482" level="INFO">Typing text 'Dawn Island' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:36.639604" elapsed="0.220193"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:36.860766" level="INFO">Typing text '10797' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:36.860194" elapsed="0.195578"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:37.057214" level="INFO">Typing text '9946543210' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:37.056330" elapsed="0.214022"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:37.271774" level="INFO">Typing text '123456' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:37.271140" elapsed="0.198088"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:37.470434" level="INFO">Typing text 'SunGod' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:37.469619" elapsed="0.222743"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:37.693411" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:37.692824" elapsed="0.190635"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:37.884409" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:37.883848" elapsed="0.215388"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:38.100182" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:38.099648" elapsed="1.566740"/>
+</kw>
+<arg>Firstname=Luffy</arg>
+<arg>Lastname=Monkey D.</arg>
+<arg>Address=Goa Kingdome</arg>
+<arg>City=Windmill Village</arg>
+<arg>State=Dawn Island</arg>
+<arg>Zipcode=10797</arg>
+<arg>Phno=9946543210</arg>
+<arg>SSN=123456</arg>
+<arg>Username=SunGod</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:47:33.701016" elapsed="5.965644"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:47:39.668025" elapsed="2.345417"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:47:24.784562" elapsed="17.229888"/>
+</test>
+<test id="s1-t2" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:42.022531" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:47:42.022045" elapsed="8.108371"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:47:50.131316" elapsed="0.047283"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:47:50.178973" elapsed="0.002529"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:47:42.021268" elapsed="8.160478"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:50.184497" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:50.183876" elapsed="2.078372"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:52.264369" level="INFO">Typing text 'Zoro' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:52.262718" elapsed="0.191495"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:52.455459" level="INFO">Typing text 'Zoro' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:52.454825" elapsed="0.231474"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:52.688142" level="INFO">Typing text 'Rornowa' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:52.686705" elapsed="0.200958"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:52.889159" level="INFO">Typing text 'Goa Kingdome' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:52.888168" elapsed="0.218314"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:53.107514" level="INFO">Typing text 'Shells Town Marine Base' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:53.106917" elapsed="0.219347"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:53.327241" level="INFO">Typing text 'Dawn Island' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:53.326664" elapsed="0.216805"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:53.544567" level="INFO">Typing text '60601' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:53.543945" elapsed="0.204600"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:53.749509" level="INFO">Typing text '8786543211' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:53.748941" elapsed="0.229614"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:53.979495" level="INFO">Typing text '567890' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:53.978948" elapsed="0.207118"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:54.187146" level="INFO">Typing text 'Swordsman' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:54.186495" elapsed="0.186944"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:54.374858" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:54.373876" elapsed="0.194353"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:54.569189" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:54.568612" elapsed="0.202788"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:54.772327" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:47:54.771819" elapsed="1.114273"/>
+</kw>
+<arg>Firstname=Zoro</arg>
+<arg>Lastname=Rornowa</arg>
+<arg>Address=Goa Kingdome</arg>
+<arg>City=Shells Town Marine Base</arg>
+<arg>State=Dawn Island</arg>
+<arg>Zipcode=60601</arg>
+<arg>Phno=8786543211</arg>
+<arg>SSN=567890</arg>
+<arg>Username=Swordsman</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:47:50.182786" elapsed="5.703565"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:47:55.889579" elapsed="2.440216"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:47:42.016434" elapsed="16.314033"/>
+</test>
+<test id="s1-t3" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:47:58.337933" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:47:58.337367" elapsed="7.559843"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:48:05.897792" elapsed="0.038582"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:48:05.936785" elapsed="0.004141"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:47:58.336434" elapsed="7.604771"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:05.944134" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:05.943559" elapsed="2.747823"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:08.693023" level="INFO">Typing text 'Nami' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:08.692157" elapsed="0.190385"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:08.883590" level="INFO">Typing text 'Nami' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:08.882984" elapsed="0.203223"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:09.087166" level="INFO">Typing text 'Cat Burgler' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:09.086597" elapsed="0.225924"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:09.313862" level="INFO">Typing text 'East Blue Region' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:09.312914" elapsed="0.201750"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:09.515851" level="INFO">Typing text 'Cocoyasi Village' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:09.515216" elapsed="0.185867"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:09.702042" level="INFO">Typing text 'Canomi Island' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:09.701474" elapsed="0.207107"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:09.909553" level="INFO">Typing text '75224' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:09.908989" elapsed="0.180597"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:10.090498" level="INFO">Typing text '9876546456' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:10.089968" elapsed="0.214004"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:10.305496" level="INFO">Typing text '678901' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:10.304781" elapsed="0.200522"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:10.506431" level="INFO">Typing text 'Navigator' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:10.505712" elapsed="0.202202"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:10.709261" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:10.708316" elapsed="0.203738"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:10.913003" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:10.912440" elapsed="0.198723"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:11.112034" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:11.111554" elapsed="1.369935"/>
+</kw>
+<arg>Firstname=Nami</arg>
+<arg>Lastname=Cat Burgler</arg>
+<arg>Address=East Blue Region</arg>
+<arg>City=Cocoyasi Village</arg>
+<arg>State=Canomi Island</arg>
+<arg>Zipcode=75224</arg>
+<arg>Phno=9876546456</arg>
+<arg>SSN=678901</arg>
+<arg>Username=Navigator</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:48:05.942298" elapsed="6.539440"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:48:12.482772" elapsed="2.459008"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:47:58.332250" elapsed="16.610316"/>
+</test>
+<test id="s1-t4" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:14.950080" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:48:14.949600" elapsed="8.662873"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:48:23.613054" elapsed="0.051112"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:48:23.664524" elapsed="0.002322"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:48:14.948904" elapsed="8.718172"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:23.669866" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:23.669249" elapsed="1.797425"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:25.467791" level="INFO">Typing text 'Usopp' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:25.467080" elapsed="0.194355"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:25.662737" level="INFO">Typing text 'Usopp' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:25.662077" elapsed="0.230381"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:25.894114" level="INFO">Typing text 'Sniper King' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:25.893179" elapsed="0.232937"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:26.127408" level="INFO">Typing text 'East Blue Region' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:26.126692" elapsed="0.243213"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:26.371008" level="INFO">Typing text 'Syrup Village' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:26.370397" elapsed="0.222185"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:26.593607" level="INFO">Typing text 'Gecko Island' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:26.593016" elapsed="0.239057"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:26.833279" level="INFO">Typing text '98101' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:26.832465" elapsed="0.204717"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:27.039803" level="INFO">Typing text '8576543456' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:27.037593" elapsed="0.197412"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:27.235991" level="INFO">Typing text '789012' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:27.235394" elapsed="0.206286"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:27.443029" level="INFO">Typing text 'Sniper' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:27.442129" elapsed="0.234399"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:27.677630" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:27.676933" elapsed="0.198816"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:27.876894" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:27.876160" elapsed="0.187209"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:28.064308" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:28.063805" elapsed="2.562774"/>
+</kw>
+<arg>Firstname=Usopp</arg>
+<arg>Lastname=Sniper King</arg>
+<arg>Address=East Blue Region</arg>
+<arg>City=Syrup Village</arg>
+<arg>State=Gecko Island</arg>
+<arg>Zipcode=98101</arg>
+<arg>Phno=8576543456</arg>
+<arg>SSN=789012</arg>
+<arg>Username=Sniper</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:48:23.668047" elapsed="6.958800"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:48:30.628073" elapsed="2.594452"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:48:14.944750" elapsed="18.278667"/>
+</test>
+<test id="s1-t5" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:33.231113" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:48:33.230531" elapsed="7.694097"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:48:40.925023" elapsed="0.095813"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:48:41.021190" elapsed="0.002515"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:48:33.229738" elapsed="7.794195"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:41.026363" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:41.025891" elapsed="1.668003"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:42.694960" level="INFO">Typing text 'Sanji' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:42.694321" elapsed="0.167056"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:42.862571" level="INFO">Typing text 'Sanji' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:42.861927" elapsed="0.203564"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:43.066462" level="INFO">Typing text 'Vinsmoker' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:43.065888" elapsed="0.213946"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:43.280765" level="INFO">Typing text 'East Blue Region' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:43.280216" elapsed="0.214211"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:43.495710" level="INFO">Typing text 'Baratie' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:43.495096" elapsed="0.207183"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:43.703246" level="INFO">Typing text 'Sambas Region Waters' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:43.702681" elapsed="0.220857"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:43.924536" level="INFO">Typing text '6361' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:43.923942" elapsed="0.207886"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:44.134436" level="INFO">Typing text '7876549876' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:44.132395" elapsed="0.217012"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:44.350354" level="INFO">Typing text '890123' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:44.349800" elapsed="0.198784"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:44.549550" level="INFO">Typing text 'Cook' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:44.548970" elapsed="0.204433"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:44.754414" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:44.753804" elapsed="0.192401"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:44.947193" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:44.946591" elapsed="0.191415"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:45.138887" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:45.138393" elapsed="1.614310"/>
+</kw>
+<arg>Firstname=Sanji</arg>
+<arg>Lastname=Vinsmoker</arg>
+<arg>Address=East Blue Region</arg>
+<arg>City=Baratie</arg>
+<arg>State=Sambas Region Waters</arg>
+<arg>Zipcode=6361</arg>
+<arg>Phno=7876549876</arg>
+<arg>SSN=890123</arg>
+<arg>Username=Cook</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:48:41.024885" elapsed="5.728089"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:48:46.754013" elapsed="2.404571"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:48:33.225271" elapsed="15.934400"/>
+</test>
+<test id="s1-t6" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:49.166215" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:48:49.165703" elapsed="7.204546"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:48:56.371521" elapsed="0.039775"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:48:56.411665" elapsed="0.003208"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:48:49.164987" elapsed="7.250136"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:56.418023" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:56.417351" elapsed="1.565608"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:57.984477" level="INFO">Typing text 'Chopper' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:57.983477" elapsed="0.199532"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:58.184073" level="INFO">Typing text 'Chopper' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:58.183455" elapsed="0.213401"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:58.397833" level="INFO">Typing text 'Tony Tony ' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:58.397260" elapsed="0.206810"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:58.605440" level="INFO">Typing text 'Sakura Kingdome' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:58.604462" elapsed="0.216605"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:58.822249" level="INFO">Typing text 'Big Horn' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:58.821457" elapsed="0.224366"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:59.046924" level="INFO">Typing text 'Drum Island' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:59.046283" elapsed="0.229920"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:59.277702" level="INFO">Typing text '51851' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:59.276933" elapsed="0.219846"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:59.497752" level="INFO">Typing text '9876542342' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:59.497166" elapsed="0.199604"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:59.697797" level="INFO">Typing text '456788' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:59.697223" elapsed="0.204318"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:48:59.902518" level="INFO">Typing text 'Doctor' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:48:59.901941" elapsed="0.198486"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:00.101553" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:00.100831" elapsed="0.225075"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:00.326972" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:00.326333" elapsed="0.189230"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:00.516448" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:00.515964" elapsed="1.520478"/>
+</kw>
+<arg>Firstname=Chopper</arg>
+<arg>Lastname=Tony Tony </arg>
+<arg>Address=Sakura Kingdome</arg>
+<arg>City=Big Horn</arg>
+<arg>State=Drum Island</arg>
+<arg>Zipcode=51851</arg>
+<arg>Phno=9876542342</arg>
+<arg>SSN=456788</arg>
+<arg>Username=Doctor</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:48:56.416301" elapsed="5.620387"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:49:02.038067" elapsed="2.399215"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:48:49.161163" elapsed="15.276845"/>
+</test>
+<test id="s1-t7" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:04.445722" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:49:04.445256" elapsed="7.886008"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:49:12.331695" elapsed="0.052810"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:49:12.384880" elapsed="0.002689"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:49:04.444555" elapsed="7.943358"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:12.391344" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:12.390875" elapsed="2.076022"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:14.468274" level="INFO">Typing text 'Robin' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:14.467519" elapsed="0.182410"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:14.650934" level="INFO">Typing text 'Robin' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:14.650326" elapsed="0.207984"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:14.859737" level="INFO">Typing text 'Niko' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:14.858907" elapsed="0.193052"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:15.052944" level="INFO">Typing text 'Alabasta Kingdome' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:15.052360" elapsed="0.212987"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:15.266295" level="INFO">Typing text 'Going Merry' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:15.265732" elapsed="0.205310"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:15.471952" level="INFO">Typing text 'Ohara' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:15.471419" elapsed="0.195961"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:15.668297" level="INFO">Typing text '45232' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:15.667752" elapsed="0.208843"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:15.877576" level="INFO">Typing text '9676546652' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:15.876980" elapsed="0.195649"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:16.074125" level="INFO">Typing text '330414' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:16.073466" elapsed="0.196749"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:16.271203" level="INFO">Typing text 'Archaeologist' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:16.270635" elapsed="0.208030"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:16.480220" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:16.479238" elapsed="0.191453"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:16.671605" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:16.671064" elapsed="0.209834"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:16.881796" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:16.881287" elapsed="1.604704"/>
+</kw>
+<arg>Firstname=Robin</arg>
+<arg>Lastname=Niko</arg>
+<arg>Address=Alabasta Kingdome</arg>
+<arg>City=Going Merry</arg>
+<arg>State=Ohara</arg>
+<arg>Zipcode=45232</arg>
+<arg>Phno=9676546652</arg>
+<arg>SSN=330414</arg>
+<arg>Username=Archaeologist</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:49:12.389697" elapsed="6.096546"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:49:18.487592" elapsed="2.372492"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:49:04.439804" elapsed="16.421056"/>
+</test>
+<test id="s1-t8" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:20.868186" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:49:20.867732" elapsed="7.189353"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:49:28.057561" elapsed="0.043310"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:49:28.101235" elapsed="0.002611"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:49:20.867104" elapsed="7.236983"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:28.106963" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:28.106434" elapsed="1.623023"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:29.730975" level="INFO">Typing text 'Franky' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:29.730103" elapsed="0.228001"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:29.959327" level="INFO">Typing text 'Franky' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:29.958693" elapsed="0.201342"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:30.161861" level="INFO">Typing text 'Cyborg' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:30.160615" elapsed="0.197113"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:30.358802" level="INFO">Typing text 'Grand Line' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:30.358153" elapsed="0.211459"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:30.570659" level="INFO">Typing text 'Bridge of Hesitation' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:30.570014" elapsed="0.216588"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:30.787602" level="INFO">Typing text 'Water 7 Metropolis' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:30.787028" elapsed="0.212552"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:31.000734" level="INFO">Typing text '39931' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:30.999978" elapsed="0.191301"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:31.192378" level="INFO">Typing text '8825752425' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:31.191774" elapsed="0.204255"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:31.397032" level="INFO">Typing text '202206' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:31.396422" elapsed="0.201228"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:31.598845" level="INFO">Typing text 'Shipwright' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:31.598204" elapsed="0.202776"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:31.802177" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:31.801537" elapsed="0.185045"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:31.987502" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:31.986959" elapsed="0.185351"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:32.173193" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:32.172690" elapsed="1.449145"/>
+</kw>
+<arg>Firstname=Franky</arg>
+<arg>Lastname=Cyborg</arg>
+<arg>Address=Grand Line</arg>
+<arg>City=Bridge of Hesitation</arg>
+<arg>State=Water 7 Metropolis</arg>
+<arg>Zipcode=39931</arg>
+<arg>Phno=8825752425</arg>
+<arg>SSN=202206</arg>
+<arg>Username=Shipwright</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:49:28.105359" elapsed="5.516727"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:49:33.624517" elapsed="2.489343"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:49:20.862822" elapsed="15.251969"/>
+</test>
+<test id="s1-t9" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:36.121273" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:49:36.120801" elapsed="7.530251"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:49:43.652371" elapsed="0.059764"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:49:43.712550" elapsed="0.002930"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:49:36.120135" elapsed="7.595587"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:43.719895" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:43.718033" elapsed="2.901323"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:46.621144" level="INFO">Typing text 'Brook ' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:46.619947" elapsed="0.188804"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:46.809823" level="INFO">Typing text 'Brook ' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:46.809189" elapsed="0.218969"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:47.029223" level="INFO">Typing text 'KIng Soul' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:47.028585" elapsed="0.280086"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:47.310498" level="INFO">Typing text 'Floria Triangle' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:47.309226" elapsed="0.248136"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:47.558447" level="INFO">Typing text 'Courtyard' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:47.557774" elapsed="0.217755"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:47.776524" level="INFO">Typing text 'Thriller Bark ' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:47.775924" elapsed="0.252493"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:48.029887" level="INFO">Typing text '33944' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:48.029180" elapsed="0.222524"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:48.252750" level="INFO">Typing text '7762481388' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:48.252100" elapsed="0.233108"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:48.486248" level="INFO">Typing text '117441' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:48.485610" elapsed="0.206699"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:48.693914" level="INFO">Typing text 'Musician' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:48.692901" elapsed="0.250307"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:48.944949" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:48.944115" elapsed="0.248683"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:49.193828" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:49.193200" elapsed="0.259663"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:49.453981" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:49:49.453403" elapsed="1.843173"/>
+</kw>
+<arg>Firstname=Brook </arg>
+<arg>Lastname=KIng Soul</arg>
+<arg>Address=Floria Triangle</arg>
+<arg>City=Courtyard</arg>
+<arg>State=Thriller Bark </arg>
+<arg>Zipcode=33944</arg>
+<arg>Phno=7762481388</arg>
+<arg>SSN=117441</arg>
+<arg>Username=Musician</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:49:43.716906" elapsed="7.579937"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:49:51.298381" elapsed="2.497917"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:49:36.116341" elapsed="17.681025"/>
+</test>
+<test id="s1-t10" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:49:53.805430" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:49:53.804959" elapsed="6.815518"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:50:00.621086" elapsed="0.047504"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:50:00.668987" elapsed="0.002497"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:49:53.804303" elapsed="6.867422"/>
+</kw>
+<kw name="Register User">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:00.674856" level="INFO">Clicking element 'xpath=//a[text()='Register']'.</msg>
+<arg>${register_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:00.674281" elapsed="1.675014"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:02.351698" level="INFO">Typing text 'Jinbe' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:02.350908" elapsed="0.195116"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:02.547394" level="INFO">Typing text 'Jinbe' into text field 'xpath=//input[@id='customer.firstName']'.</msg>
+<arg>${reg_first_name}</arg>
+<arg>${Firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:02.546767" elapsed="0.224207"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:02.771927" level="INFO">Typing text 'Son of sea' into text field 'xpath=//input[@id='customer.lastName']'.</msg>
+<arg>${reg_last_name}</arg>
+<arg>${Lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:02.771363" elapsed="0.247139"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:03.019572" level="INFO">Typing text 'Ryugu Kingdome' into text field 'xpath=//input[@id='customer.address.street']'.</msg>
+<arg>${reg_address}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:03.018926" elapsed="0.212459"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:03.232339" level="INFO">Typing text 'Fish-Man District' into text field 'xpath=//input[@id='customer.address.city']'.</msg>
+<arg>${reg_city}</arg>
+<arg>${City}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:03.231774" elapsed="0.215717"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:03.448424" level="INFO">Typing text 'Fish-Man Island' into text field 'xpath=//input[@id='customer.address.state']'.</msg>
+<arg>${reg_state}</arg>
+<arg>${State}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:03.447874" elapsed="0.201430"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:03.650265" level="INFO">Typing text '28011' into text field 'xpath=//input[@id='customer.address.zipCode']'.</msg>
+<arg>${reg_zip_code}</arg>
+<arg>${Zipcode}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:03.649697" elapsed="0.201097"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:03.851795" level="INFO">Typing text '9876546652' into text field 'xpath=//input[@id='customer.phoneNumber']'.</msg>
+<arg>${reg_phone}</arg>
+<arg>${Phno}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:03.851218" elapsed="0.194879"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:04.047123" level="INFO">Typing text '987651' into text field 'xpath=//input[@id='customer.ssn']'.</msg>
+<arg>${reg_ssn}</arg>
+<arg>${SSN}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:04.046496" elapsed="0.208962"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:04.256678" level="INFO">Typing text 'Helmsman' into text field 'xpath=//input[@id='customer.username']'.</msg>
+<arg>${reg_username}</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:04.256002" elapsed="0.202797"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:04.459811" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='customer.password']'.</msg>
+<arg>${reg_password}</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:04.459209" elapsed="0.207191"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:04.667346" level="INFO">Typing text 'Straw Hat' into text field 'xpath=//input[@id='repeatedPassword']'.</msg>
+<arg>${reg_confirm_password}</arg>
+<arg>${Confirm}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:04.666782" elapsed="0.190261"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:50:04.857963" level="INFO">Clicking element 'xpath=//input[@value='Register']'.</msg>
+<arg>${reg_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-20T12:50:04.857478" elapsed="1.461301"/>
+</kw>
+<arg>Firstname=Jinbe</arg>
+<arg>Lastname=Son of sea</arg>
+<arg>Address=Ryugu Kingdome</arg>
+<arg>City=Fish-Man District</arg>
+<arg>State=Fish-Man Island</arg>
+<arg>Zipcode=28011</arg>
+<arg>Phno=9876546652</arg>
+<arg>SSN=987651</arg>
+<arg>Username=Helmsman</arg>
+<arg>Password=Straw Hat</arg>
+<arg>Confirm=Straw Hat</arg>
+<status status="PASS" start="2026-06-20T12:50:00.673007" elapsed="5.646027"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:50:06.320485" elapsed="2.353781"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="PASS" start="2026-06-20T12:49:53.799393" elapsed="14.875737"/>
+</test>
+<status status="PASS" start="2026-06-20T12:47:23.970637" elapsed="164.733093"/>
+</suite>
+<statistics>
+<total>
+<stat pass="10" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="10" fail="0" skip="0">datadriver</stat>
+</tag>
+<suite>
+<stat name="Data Driven Csv" id="s1" pass="10" fail="0" skip="0">Data Driven Csv</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-20T12:47:42.016728" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:47:58.332395" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:48:14.944924" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:48:33.225396" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:48:49.161285" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:49:04.440009" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:49:20.862952" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:49:36.116466" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+<msg time="2026-06-20T12:49:53.799607" level="WARN">Multiple tests with name 'Test Case For Data Driven' executed in suite 'Data Driven Csv'.</msg>
+</errors>
+</robot>

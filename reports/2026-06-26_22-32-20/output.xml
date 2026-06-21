@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-19T22:32:21.583116" rpa="false" schemaversion="5">
+<suite id="s1" name="TC-E2E-01" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\tests\E2E\TC-E2E-01.robot">
+<kw name="Get Customer Id" owner="api_keywords" type="SETUP">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-06-19T22:32:23.016297" level="INFO">Creating Session using : alias=bank, url=https://parabank.parasoft.com/parabank/services/bank, headers={'Accept': 'application/json'},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>bank</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<arg>headers={'Accept':'application/json'}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-06-19T22:32:23.015237" elapsed="0.001404"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-06-19T22:32:24.229138" level="INFO">GET Request : url=https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale 
+ path_url=/parabank/services/bank/login/Onepiece/laughtale 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': 'application/json', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-06-19T22:32:24.229337" level="INFO">GET Response : url=https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale 
+ status=400, reason=Bad Request 
+ headers={'Date': 'Fri, 19 Jun 2026 17:02:22 GMT', 'Content-Type': 'text/plain;charset=UTF-8', 'Content-Length': '32', 'Connection': 'keep-alive', 'Server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'X-Content-Type-Options': 'nosniff', 'CF-RAY': 'a0e419d8d9e4da6d-DEL'} 
+ body=Invalid username and/or password 
+ </msg>
+<msg time="2026-06-19T22:32:24.229934" level="FAIL">HTTPError: 400 Client Error: Bad Request for url: https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale</msg>
+<var>${response}</var>
+<arg>bank</arg>
+<arg>/login/${username}/${password}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="FAIL" start="2026-06-19T22:32:23.016946" elapsed="1.219259">HTTPError: 400 Client Error: Bad Request for url: https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale</status>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="NOT RUN" start="2026-06-19T22:32:24.236506" elapsed="0.000051"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${body}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-19T22:32:24.236705" elapsed="0.000036"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${body}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-06-19T22:32:24.236956" elapsed="0.000065"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${customerID}</var>
+<arg>${body}[id]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-06-19T22:32:24.237283" elapsed="0.000669"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<arg>${Customer_Id}</arg>
+<arg>${customerID}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="NOT RUN" start="2026-06-19T22:32:24.238121" elapsed="0.000037"/>
+</kw>
+<status status="FAIL" start="2026-06-19T22:32:23.013228" elapsed="1.225104">HTTPError: 400 Client Error: Bad Request for url: https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale</status>
+</kw>
+<test id="s1-t1" name="TC-E2E-05 Many Transfers In A Row API Balances Stay Correct" line="10">
+<status status="FAIL" start="2026-06-19T22:32:24.238455" elapsed="0.000861">Parent suite setup failed:
+HTTPError: 400 Client Error: Bad Request for url: https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale</status>
+</test>
+<status status="FAIL" start="2026-06-19T22:32:21.586815" elapsed="2.654273">Suite setup failed:
+HTTPError: 400 Client Error: Bad Request for url: https://parabank.parasoft.com/parabank/services/bank/login/Onepiece/laughtale</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC-E2E-01" id="s1" pass="0" fail="1" skip="0">TC-E2E-01</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

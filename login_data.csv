@@ -1,0 +1,11 @@
+﻿*** Test Cases ***,${Firstname},${Lastname},${Address},${City},${State},${Zipcode},${Phno},${SSN},${Username},${Password},${Confirm}
+Register Luffy,Luffy,Monkey D.,Goa Kingdome,Windmill Village,Dawn Island,10797,9946543210,123456,SunGod,Straw Hat,Straw Hat
+Register Zoro,Zoro,Rornowa,Goa Kingdome,Shells Town Marine Base,Dawn Island,60601,8786543211,567890,Swordsman,Straw Hat,Straw Hat
+Register Nami,Nami,Cat Burgler,East Blue Region,Cocoyasi Village,Canomi Island,75224,9876546456,678901,Navigator,Straw Hat,Straw Hat
+Register Usopp,Usopp,Sniper King,East Blue Region,Syrup Village,Gecko Island,98101,8576543456,789012,Sniper,Straw Hat,Straw Hat
+Register Sanji,Sanji,Vinsmoker,East Blue Region,Baratie,Sambas Region Waters,6361,7876549876,890123,Cook,Straw Hat,Straw Hat
+Register Chopper,Chopper,Tony Tony ,Sakura Kingdome,Big Horn,Drum Island,51851,9876542342,456788,Doctor,Straw Hat,Straw Hat
+Register Robbin,Robin,Niko,Alabasta Kingdome,Going Merry,Ohara,45232,9676546652,330414,Archaeologist,Straw Hat,Straw Hat
+Register Franky,Franky,Cyborg,Grand Line,Bridge of Hesitation,Water 7 Metropolis,39931,8825752425,202206,Shipwright,Straw Hat,Straw Hat
+Register Brook,Brook ,KIng Soul,Floria Triangle,Courtyard,Thriller Bark ,33944,7762481388,117441,Musician,Straw Hat,Straw Hat
+Register Jinbe,Jinbe,Son of sea,Ryugu Kingdome,Fish-Man District,Fish-Man Island,28011,9876546652,987651,Helmsman,Straw Hat,Straw Hat

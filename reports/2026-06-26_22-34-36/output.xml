@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-19T22:34:36.824194" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Transfer Funds" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\tests\transfer\test_transfer_funds.robot">
+<kw name="Login With Valid User" owner="common_keywords" type="SETUP">
+<kw name="Open Browser To ParaBank" owner="common_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:37.310464" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-19T22:34:37.310103" elapsed="7.369044"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-19T22:34:44.679672" elapsed="0.385992"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-19T22:34:45.066109" elapsed="0.007106"/>
+</kw>
+<status status="PASS" start="2026-06-19T22:34:37.308780" elapsed="7.764730"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:45.074884" level="INFO">Typing text 'Onepiece' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:45.073906" elapsed="0.793345"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:45.870415" level="INFO">Typing text 'laughtale' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:45.868412" elapsed="0.165680"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:46.034668" level="INFO">Clicking button 'xpath=//input[@value='Log In']'.</msg>
+<arg>xpath=//input[@value='Log In']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:46.034362" elapsed="2.082965"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Accounts Overview</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:34:48.117585" elapsed="0.022809"/>
+</kw>
+<status status="PASS" start="2026-06-19T22:34:37.307674" elapsed="10.832921"/>
+</kw>
+<test id="s1-t1" name="TC-TF-UI-01" line="12">
+<kw name="Open New Account" owner="OpenAccountPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:48.142689" level="INFO">Clicking link 'Open New Account'.</msg>
+<arg>Open New Account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:48.142464" elapsed="0.778783"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:48.921922" level="INFO">Selecting options from selection list 'id=type' by label SAVINGS.</msg>
+<arg>id=type</arg>
+<arg>${account_type}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2026-06-19T22:34:48.921543" elapsed="0.115873"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:49.037958" level="INFO">Clicking button 'xpath=//input[@value='Open New Account']'.</msg>
+<arg>xpath=//input[@value='Open New Account']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:49.037679" elapsed="0.114031"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-19T22:34:51.152984" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-19T22:34:49.151989" elapsed="2.001238"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Account Opened!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:34:51.153607" elapsed="0.065436"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:51.237692" level="INFO">Current page contains element 'id=newAccountId'.</msg>
+<arg>id=newAccountId</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:34:51.219364" elapsed="0.018492"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:51.275773" level="INFO">${account_id} = </msg>
+<var>${account_id}</var>
+<arg>id=newAccountId</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:51.238136" elapsed="0.037710"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:34:51.278192" level="INFO">${UI_Account_ID} = </msg>
+<arg>${UI_Account_ID}</arg>
+<arg>${account_id}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:34:51.276160" elapsed="0.002169"/>
+</kw>
+<arg>SAVINGS</arg>
+<status status="PASS" start="2026-06-19T22:34:48.142008" elapsed="3.136473"/>
+</kw>
+<kw name="Open New Account" owner="OpenAccountPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:51.281252" level="INFO">Clicking link 'Open New Account'.</msg>
+<arg>Open New Account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:51.280927" elapsed="0.837787"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:52.119885" level="INFO">Selecting options from selection list 'id=type' by label CHECKING.</msg>
+<arg>id=type</arg>
+<arg>${account_type}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2026-06-19T22:34:52.119273" elapsed="0.064079"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:52.183858" level="INFO">Clicking button 'xpath=//input[@value='Open New Account']'.</msg>
+<arg>xpath=//input[@value='Open New Account']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:52.183598" elapsed="0.100851"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-19T22:34:54.285651" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-19T22:34:52.284765" elapsed="2.001159"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Account Opened!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:34:54.286358" elapsed="0.014931"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:54.367135" level="INFO">Current page contains element 'id=newAccountId'.</msg>
+<arg>id=newAccountId</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:34:54.301581" elapsed="0.065718"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:54.393241" level="INFO">${account_id} = </msg>
+<var>${account_id}</var>
+<arg>id=newAccountId</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:54.367584" elapsed="0.025730"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:34:54.394166" level="INFO">${UI_Account_ID} = </msg>
+<arg>${UI_Account_ID}</arg>
+<arg>${account_id}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:34:54.393594" elapsed="0.000633"/>
+</kw>
+<arg>CHECKING</arg>
+<status status="PASS" start="2026-06-19T22:34:51.279401" elapsed="3.115453"/>
+</kw>
+<kw name="Transfer Funds Between Two Accounts" owner="TransferFundPage">
+<kw name="Open New Account" owner="OpenAccountPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:54.396712" level="INFO">Clicking link 'Open New Account'.</msg>
+<arg>Open New Account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:54.396483" elapsed="0.817045"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:55.214616" level="INFO">Selecting options from selection list 'id=type' by label SAVINGS.</msg>
+<arg>id=type</arg>
+<arg>${account_type}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2026-06-19T22:34:55.214004" elapsed="0.118813"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:55.333331" level="INFO">Clicking button 'xpath=//input[@value='Open New Account']'.</msg>
+<arg>xpath=//input[@value='Open New Account']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:55.333067" elapsed="0.098737"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-19T22:34:57.433172" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-19T22:34:55.432058" elapsed="2.001406"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Account Opened!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:34:57.433765" elapsed="0.015867"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:57.463773" level="INFO">Current page contains element 'id=newAccountId'.</msg>
+<arg>id=newAccountId</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:34:57.449931" elapsed="0.014019"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:57.492578" level="INFO">${account_id} = </msg>
+<var>${account_id}</var>
+<arg>id=newAccountId</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:57.464420" elapsed="0.028238"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:34:57.493608" level="INFO">${UI_Account_ID} = </msg>
+<arg>${UI_Account_ID}</arg>
+<arg>${account_id}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:34:57.492970" elapsed="0.000699"/>
+</kw>
+<arg>SAVINGS</arg>
+<status status="PASS" start="2026-06-19T22:34:54.396166" elapsed="3.097611"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:57.494229" level="INFO">Clicking element 'xpath=//a[text()='Transfer Funds']'.</msg>
+<arg>${transfer_funds_link}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:57.493930" elapsed="1.065757"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${amount_field}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:34:58.559989" elapsed="0.020855"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:58.581401" level="INFO">Typing text '100' into text field 'xpath=//input[@id='amount']'.</msg>
+<arg>${amount_field}</arg>
+<arg>100</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:58.581087" elapsed="0.114905"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:34:58.696548" level="INFO">Clicking element 'xpath=//select[@id='fromAccountId']'.</msg>
+<arg>${from_account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:34:58.696243" elapsed="0.131938"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-19T22:35:03.829252" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-19T22:34:58.828556" elapsed="5.000846"/>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:03.829962" level="INFO">Selecting options from selection list 'xpath=//select[@id='fromAccountId']' by index 0.</msg>
+<arg>${from_account}</arg>
+<arg>0</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="PASS" start="2026-06-19T22:35:03.829642" elapsed="0.075974"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:03.906226" level="INFO">Clicking element 'xpath=//select[@id='toAccountId']'.</msg>
+<arg>${to_account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:35:03.905875" elapsed="0.116050"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-19T22:35:09.023186" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-19T22:35:04.022170" elapsed="5.001170"/>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:09.024228" level="INFO">Selecting options from selection list 'xpath=//select[@id='toAccountId']' by index 1.</msg>
+<msg time="2026-06-19T22:35:09.228620" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-19T22:35:09.228879" level="FAIL">NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</msg>
+<arg>${to_account}</arg>
+<arg>1</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="FAIL" start="2026-06-19T22:35:09.023699" elapsed="0.218433">NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${transfer_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-19T22:35:09.242442" elapsed="0.000055"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${transfer_complete_message}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-06-19T22:35:09.242669" elapsed="0.000036"/>
+</kw>
+<doc>This keyword transfers funds between two accounts.</doc>
+<status status="FAIL" start="2026-06-19T22:34:54.395708" elapsed="14.847180">NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</kw>
+<status status="FAIL" start="2026-06-19T22:34:48.140722" elapsed="21.104096">NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</test>
+<test id="s1-t2" name="TC-TF-UI-02 Verify Transfer Confirmation Details" line="17">
+<kw name="Transfer Funds Between Two Accounts" owner="TransferFundPage">
+<kw name="Open New Account" owner="OpenAccountPage">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:09.248309" level="INFO">Clicking link 'Open New Account'.</msg>
+<arg>Open New Account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:35:09.248058" elapsed="0.798210"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:10.047080" level="INFO">Selecting options from selection list 'id=type' by label SAVINGS.</msg>
+<arg>id=type</arg>
+<arg>${account_type}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2026-06-19T22:35:10.046645" elapsed="0.095479"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:10.142734" level="INFO">Clicking button 'xpath=//input[@value='Open New Account']'.</msg>
+<arg>xpath=//input[@value='Open New Account']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:35:10.142421" elapsed="0.105904"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-19T22:35:12.249841" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-19T22:35:10.248725" elapsed="2.001273"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Account Opened!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:35:12.250234" elapsed="0.012531"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:12.274342" level="INFO">Current page contains element 'id=newAccountId'.</msg>
+<arg>id=newAccountId</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:35:12.263010" elapsed="0.011465"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:12.297093" level="INFO">${account_id} = </msg>
+<var>${account_id}</var>
+<arg>id=newAccountId</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:35:12.274701" elapsed="0.022456"/>
+</kw>
+<kw name="Set Suite Variable" owner="BuiltIn">
+<msg time="2026-06-19T22:35:12.298018" level="INFO">${UI_Account_ID} = </msg>
+<arg>${UI_Account_ID}</arg>
+<arg>${account_id}</arg>
+<doc>Makes a variable available everywhere within the scope of the current suite.</doc>
+<status status="PASS" start="2026-06-19T22:35:12.297441" elapsed="0.000654"/>
+</kw>
+<arg>SAVINGS</arg>
+<status status="PASS" start="2026-06-19T22:35:09.247727" elapsed="3.050492"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:12.298675" level="INFO">Clicking element 'xpath=//a[text()='Transfer Funds']'.</msg>
+<arg>${transfer_funds_link}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:35:12.298414" elapsed="0.941461"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${amount_field}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-19T22:35:13.240238" elapsed="0.016270"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:13.257580" level="INFO">Typing text '100' into text field 'xpath=//input[@id='amount']'.</msg>
+<arg>${amount_field}</arg>
+<arg>100</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:35:13.256834" elapsed="0.188081"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:13.445492" level="INFO">Clicking element 'xpath=//select[@id='fromAccountId']'.</msg>
+<arg>${from_account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:35:13.445183" elapsed="0.117931"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-19T22:35:18.564830" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-19T22:35:13.563516" elapsed="5.001517"/>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:18.566114" level="INFO">Selecting options from selection list 'xpath=//select[@id='fromAccountId']' by index 0.</msg>
+<arg>${from_account}</arg>
+<arg>0</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="PASS" start="2026-06-19T22:35:18.565342" elapsed="0.071583"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:18.637462" level="INFO">Clicking element 'xpath=//select[@id='toAccountId']'.</msg>
+<arg>${to_account}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-19T22:35:18.637168" elapsed="0.118197"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-19T22:35:23.756387" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-19T22:35:18.755594" elapsed="5.001005"/>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<msg time="2026-06-19T22:35:23.757258" level="INFO">Selecting options from selection list 'xpath=//select[@id='toAccountId']' by index 1.</msg>
+<msg time="2026-06-19T22:35:23.970777" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-19T22:35:23.971062" level="FAIL">NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</msg>
+<arg>${to_account}</arg>
+<arg>1</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="FAIL" start="2026-06-19T22:35:23.756888" elapsed="0.215442">NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${transfer_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-06-19T22:35:23.972674" elapsed="0.000059"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${transfer_complete_message}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-06-19T22:35:23.972880" elapsed="0.000035"/>
+</kw>
+<doc>This keyword transfers funds between two accounts.</doc>
+<status status="FAIL" start="2026-06-19T22:35:09.247051" elapsed="14.726038">NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</kw>
+<kw name="Verify Transfer Confirmation Details" owner="TransferFundPage">
+<status status="NOT RUN" start="2026-06-19T22:35:23.974062" elapsed="0.000075"/>
+</kw>
+<status status="FAIL" start="2026-06-19T22:35:09.246243" elapsed="14.728588">NoSuchElementException: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+</status>
+</test>
+<kw name="Close Browser Now" owner="common_keywords" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-06-19T22:35:23.979326" elapsed="2.396092"/>
+</kw>
+<status status="PASS" start="2026-06-19T22:35:23.978961" elapsed="2.396854"/>
+</kw>
+<status status="FAIL" start="2026-06-19T22:34:36.827029" elapsed="49.548914"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test Transfer Funds" id="s1" pass="0" fail="2" skip="0">Test Transfer Funds</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

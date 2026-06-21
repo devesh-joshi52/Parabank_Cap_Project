@@ -1,0 +1,32 @@
+*** Variables ***
+
+${register_btn}     xpath=//a[text()='Register']
+${logout_btn}    xpath=//a[text()='Log Out']
+${login_username}   xpath=//input[@name='username']
+${login_password}   xpath=//input[@name='password']
+${login_btn}    xpath=//input[@value='Log In']
+${easy_sign_up}     xpath=//h1[@class='title']
+${reg_first_name}   xpath=//input[@id='customer.firstName']
+${reg_last_name}      xpath=//input[@id='customer.lastName']
+${reg_address}    xpath=//input[@id='customer.address.street']
+${reg_city}   xpath=//input[@id='customer.address.city']
+${reg_state}  xpath=//input[@id='customer.address.state']
+${reg_zip_code}    xpath=//input[@id='customer.address.zipCode']
+${reg_phone}  xpath=//input[@id='customer.phoneNumber']
+${reg_ssn}    xpath=//input[@id='customer.ssn']
+${reg_username}    xpath=//input[@id='customer.username']
+${reg_password}    xpath=//input[@id='customer.password']
+${reg_confirm_password}    xpath=//input[@id='repeatedPassword']
+${reg_btn}  xpath=//input[@value='Register']
+${welcome_msg}  xpath=//h1[@class='title']
+${error_message}    xpath=//span[@id='customer.address.street.errors']
+
+
+${transfer_funds_link}   xpath=//a[text()='Transfer Funds']
+${amount_field}     xpath=//input[@id='amount']
+${from_account}     xpath=//select[@id='fromAccountId']
+${to_account}       xpath=//select[@id='toAccountId']
+${transfer_btn}   xpath=//input[@value='Transfer']
+${transfer_complete_message}   xpath=//h1[text()='Transfer Complete!']
+
+${new_acc_no}   xapth=//a[@id='newAccountId']

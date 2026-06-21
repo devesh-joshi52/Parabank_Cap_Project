@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-20T12:29:18.357771" rpa="false" schemaversion="5">
+<suite id="s1" name="Data Driven Csv" source="C:\Users\jdeve\OneDrive\Desktop\ParaBank\data_driven_csv.robot">
+<test id="s1-t1" name="Test Case For Data Driven" line="28">
+<kw name="Open Browser To ParaBank" owner="common_keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-20T12:29:19.303906" level="INFO">Opening browser 'chrome' to base url 'https://parabank.parasoft.com/parabank/overview.htm'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-20T12:29:19.303522" elapsed="11.400256"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-20T12:29:30.704465" elapsed="0.054815"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-06-20T12:29:30.759677" elapsed="0.003415"/>
+</kw>
+<status status="PASS" start="2026-06-20T12:29:19.302147" elapsed="11.461204"/>
+</kw>
+<kw name="Register User">
+<msg time="2026-06-20T12:29:30.769628" level="FAIL">Variable '${Firstname}' not found. Did you mean:
+    ${reg_first_name}</msg>
+<arg>${Firstname}</arg>
+<arg>${Lastname}</arg>
+<arg>${Address}</arg>
+<arg>${City}</arg>
+<arg>${State}</arg>
+<arg>${Zipcode}</arg>
+<arg>${Phno}</arg>
+<arg>${SSN}</arg>
+<arg>${Username}</arg>
+<arg>${Password}</arg>
+<arg>${Confirm}</arg>
+<status status="FAIL" start="2026-06-20T12:29:30.766079" elapsed="0.003974">Variable '${Firstname}' not found. Did you mean:
+    ${reg_first_name}</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-20T12:29:30.772734" elapsed="2.687504"/>
+</kw>
+<doc>Data driven testing using csv</doc>
+<tag>datadriver</tag>
+<status status="FAIL" start="2026-06-20T12:29:19.299915" elapsed="14.161240">Variable '${Firstname}' not found. Did you mean:
+    ${reg_first_name}</status>
+</test>
+<status status="FAIL" start="2026-06-20T12:29:18.363834" elapsed="15.103918"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">datadriver</stat>
+</tag>
+<suite>
+<stat name="Data Driven Csv" id="s1" pass="0" fail="1" skip="0">Data Driven Csv</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-20T12:29:19.180714" level="ERROR">[ DataDriver ] Error in robot file:
+  File "C:\Users\jdeve\OneDrive\Desktop\ParaBank\data_driven_csv.robot", line 0</msg>
+<msg time="2026-06-20T12:29:19.184170" level="ERROR">In source file:
+  File "C:\Users\jdeve\OneDrive\Desktop\ParaBank/login_data.csv", line 0</msg>
+<msg time="2026-06-20T12:29:19.299055" level="ERROR">Calling method '_start_suite' of listener 'DataDriver' failed: FileNotFoundError: File attribute was not a full path. Tried to find C:\Users\jdeve\OneDrive\Desktop\ParaBank\login_data.csv but file does not exist.</msg>
+</errors>
+</robot>
