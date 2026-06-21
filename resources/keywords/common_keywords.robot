@@ -35,6 +35,10 @@ Login With Valid User
         Register With Valid Credentials
 
         Wait Until Page Contains    Welcome
+
+        Go To    https://parabank.parasoft.com/parabank/overview.htm
+
+        Wait Until Page Contains    Accounts Overview
     END
 
 Regestration

@@ -10,7 +10,7 @@ Test Teardown  Close Browser Now
 *** Test Cases ***
 
 TC-API-06 Check Destination Account is Credited After Transfer
-
+    Ensure Two Accounts Exist
     Get Destination Balance Before Transfer
     Transfer Funds Between Two Accounts
     Verify Destination Account Credited    100

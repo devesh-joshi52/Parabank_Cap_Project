@@ -35,7 +35,13 @@ Register With Valid Credentials
     Click Button    ${reg_btn}
     Wait Until Element Is Visible    ${welcome_msg}
     
-    Click element    ${logout_btn}
+    ${logout_present}=    Run Keyword And Return Status
+    ...    Page Should Contain Element
+    ...    ${logout_btn}
+
+    IF    ${logout_present}
+        Click Element    ${logout_btn}
+    END
 
 
 Register with Mandatory Fields Empty

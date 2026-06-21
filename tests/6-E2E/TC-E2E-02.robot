@@ -8,6 +8,7 @@ Suite Setup    Get Customer Id
 *** Test Cases ***
 
 TC-E2E-02 Many Transfers In A Row API Balances Stay Correct
+    Ensure Two Accounts Exist
 
     Get All Balances Before Transfers
 

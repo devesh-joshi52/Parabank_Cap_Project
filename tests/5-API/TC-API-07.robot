@@ -8,6 +8,7 @@ Suite Setup    Get Customer Id
 *** Test Cases ***
 
 TC-API-07 Transfer Debit Equals Credit No Money Lost
+    Ensure Two Accounts Exist
 
     Get Source Balance Before Transfer
     Get Destination Balance Before Transfer

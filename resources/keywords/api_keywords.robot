@@ -3,6 +3,9 @@ Library     SeleniumLibrary
 Library     RequestsLibrary
 Library     Collections
 Resource    ../../variables/locators.robot
+Resource    ../pages/OpenAccountPage.robot
+Resource    ../pages/LoginPage.robot
+Resource    ../keywords/common_keywords.robot
 
 *** Variables ***
 ${BASE_URL}   https://parabank.parasoft.com/parabank/services/bank
@@ -239,6 +242,32 @@ Get All Balances Before Transfers
     Set Suite Variable    ${accA_before}
     Set Suite Variable    ${accB_before}
     Set Suite Variable    ${accC_before}
+
+Ensure Two Accounts Exist
+
+    ${response}=    GET On Session
+    ...    parabank
+    ...    /customers/${Customer_Id}/accounts
+    ...    expected_status=any
+
+    ${body}=    Set Variable    ${response.json()}
+
+    ${account_count}=    Get Length    ${body}
+
+    Log To Console    Number of Accounts = ${account_count}
+
+    IF    ${account_count} < 2
+
+        Log To Console    Creating missing accounts...
+
+        Login With Valid User
+
+        Open New Account    SAVINGS
+        Open New Account    CHECKING
+
+        Close Browser Now
+
+    END
 
 Get All Balances After Transfers
 

@@ -10,7 +10,7 @@ Test Teardown  Close Browser Now
 *** Test Cases ***
 
 TC-API-05 Check Source Account is Debited After Transfer
-
+    Ensure Two Accounts Exist
     Get Source Balance Before Transfer
     Transfer Funds Between Two Accounts
     Verify Source Account Debited    100
